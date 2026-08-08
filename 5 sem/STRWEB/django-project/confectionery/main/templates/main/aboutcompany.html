@@ -1,0 +1,105 @@
+{% extends 'main/default-layout.html' %}
+
+{% block title %}
+    О компании
+{% endblock %}
+
+{% block content %}
+    <section id="logo-about-company">
+        <h2>Логотип</h2>
+        <img src="{{ company_inf.image.url }}" alt="logo-about-us" id="logo-about">
+    </section>
+    <hr class="line-page">
+    <section id="about-company">
+        <h2>О нас</h2>
+        <p>{{ company_inf.text }}</p>
+    </section>
+    <hr class="line-page">
+    <section id="video-about-company">
+        <h2>Видео c нашим поваром</h2>
+        <figure>
+            <video controls loop autoplay id="video-about">
+                <!-- <source src="{{ company_inf.video.url }}" type="video/mp4"> -->
+            </video>
+            <!-- <figcaption>Подпись к видео</figcaption> -->
+        </figure>
+    </section>
+    <hr class="line-page">
+    <section id="history-main-page">
+        <h2>Наша история</h2>
+        <ul class="history-list">
+            {% for year, event in company_inf.history %}
+            <li><strong>{{ year }}</strong> - {{ event }}</li>
+            {% endfor %}
+        </ul>
+    </section>
+    <hr class="line-page">
+    <section id="requisites-about-company">
+        <h2>Реквизиты</h2>
+        <div class="requisites">
+            <h3>Информация:</h3>
+            <p>Название компании: {{ requisites.name }}</p>
+            <p>Юридический адрес: {{ requisites.legal_address }}</p>
+            <p>Фактический адрес: {{ requisites.actual_address }}</p>
+            <p>УНП: {{ requisites.unp }}</p>
+        </div>
+        <div class="requisites">
+            <h3>Банковские реквизиты</h3>
+            <p>Наименование банка: {{ requisites.bank_name }}</p>
+            <p>БИК банка: {{ requisites.bic }}</p>
+            <p>Рассчетный счет: {{ requisites.account_number }}</p>
+            <p>Корреспондентский счет: {{ requisites.correspondent_account }}</p>
+            <p>SWIFT код: {{ requisites.swift }}</p>
+        </div>
+        <div class="requisites" >
+            <h3>Контакты:</h3>
+            <p>Телефон: {{ requisites.phone }}</p>
+            <p>Email: {{ requisites.email }}</p>
+        </div>
+    </section>
+    <hr class="line-page">
+    <section id="sertificate-about-company">
+        <h2>Сертефикат</h2>
+        <!-- <span>{{ company_inf.sertificate }}</span> -->
+        <div class="certificate">
+            <div class="header">
+                <h1>ЕДИНЫЙ РЕЕСТР ТУРАГЕНТОВ</h1>
+                <h2>СВИДЕТЕЛЬСТВО</h2>
+                <p>о внесении сведений</p>
+            </div>
+            <div class="content">
+                <p>г. Минск</p>
+                <p>17 сентября 2024 г.</p>
+                <p>Общество с ограниченной ответственностью "Сладкие мечты"</p>
+                <p>(УНП 192837465)</p>
+                <p>Реестровый номер: 12345</p>
+            </div>
+            <div class="footer">
+                <p>Осужденко А.В.</p>
+                <p>Директор Ассоциации "КондитерПомощь"</p>
+                <p>Ассоциация "Объединение кондитерских предприятий "КондитерПомощь"</p>
+                <p>100200, г. Минск, ул. Тортиков, д. 5, офис 47</p>
+                <p>Тел.: +375191111111</p>
+                <p>Email: info@bakery1.com</p>
+            </div>
+        </div>
+    </section>
+    <script>
+        $("img.cloud").each(function () {
+        var $img = $(this);
+        var imgClass = $img.attr("class");
+        var imgURL = $img.attr("src");
+        $.get(imgURL, function (data) {
+            var $svg = $(data).find("svg");
+            if (typeof imgClass !== "undefined") {
+                $svg = $svg.attr("class", imgClass + " replaced-svg");
+            }
+            $svg = $svg.removeAttr("xmlns:a");
+            if (!$svg.attr("viewBox") && $svg.attr("height") && $svg.attr("width")) {
+                $svg.attr("viewBox", "0 0 " + $svg.attr("height") + " " + $svg.attr("width"))
+            }
+            $img.replaceWith($svg);
+        }, "xml");
+        });
+    </script>
+{% endblock %}

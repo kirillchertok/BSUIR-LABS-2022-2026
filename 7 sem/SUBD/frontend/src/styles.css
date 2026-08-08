@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 13%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 13%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 13%;
+    --muted: 0 0% 46%;
+    --muted-foreground: 0 0% 100%;
+    --accent: 217 32% 51%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 89%;
+    --input: 0 0% 93%;
+    --ring: 217 32% 51%;
+    --radius: 0.5rem;
+    --primary: 217 32% 51%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 13%;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold;
+  }
+
+  a {
+    @apply text-accent hover:text-accent/80 transition-colors;
+  }
+
+  input, textarea, select {
+    @apply text-foreground;
+  }
+}
+
+/* Utility classes for smooth transitions */
+@layer utilities {
+  .transition-smooth {
+    @apply transition-all duration-200 ease-in-out;
+  }
+
+  .hover-lift {
+    @apply hover:scale-105 hover:shadow-lg transition-smooth;
+  }
+}
+
+/* Audio player custom styles */
+.audio-player {
+  @apply bg-card border border-border rounded-lg p-4 shadow-sm;
+}
+
+.audio-controls {
+  @apply flex items-center gap-3;
+}
+
+.progress-bar {
+  @apply w-full h-1 bg-secondary rounded-full cursor-pointer;
+}
+
+.progress-bar-fill {
+  @apply h-full bg-accent rounded-full transition-smooth;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Remove default button styles for custom buttons */
+button {
+  font-family: inherit;
+}
+
+/* Ensure no weird text selection colors */
+::selection {
+  @apply bg-accent text-accent-foreground;
+}

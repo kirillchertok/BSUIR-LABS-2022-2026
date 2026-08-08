@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:models="clr-namespace:Chertok.ViewModels"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             xmlns:entities="clr-namespace:Chertok.Domain.Entities;assembly=Chertok.Domain"
+             xmlns:converters="clr-namespace:Chertok.ValueConverters"
+             x:DataType="models:UpdateHeroViewModel"
+             x:Class="Chertok.Pages.UpdateHeroPage"
+             Title="UpdateHeroPage">
+
+    <ContentPage.Resources>
+        <converters:IsNotNullConverter x:Key="IsNotNull"/>
+    </ContentPage.Resources>
+
+    <StackLayout Margin="10" Spacing="15">
+        <VerticalStackLayout>
+            <Label Text="Name"/>
+            <Entry Text="{Binding HeroToUpdate.Name}" Placeholder="Name"/>
+        </VerticalStackLayout>
+
+        <VerticalStackLayout>
+            <Label Text="Date Of Birth" />
+            <DatePicker Date="{Binding HeroToUpdate.DateOfBirth}" />
+        </VerticalStackLayout>
+
+        <HorizontalStackLayout>
+            <Button Text="Pick a png image!" Command="{Binding PickImageCommand}"/>
+            <Label Text="Succesfully added" IsVisible="{Binding Image, Converter={StaticResource IsNotNull}}"/>
+        </HorizontalStackLayout>
+
+        <Button Text="Save" Command="{Binding UpdateHeroCommand}"/>
+    </StackLayout>
+</ContentPage>

@@ -1,0 +1,5 @@
+#news-text {
+    column-count: 3;
+    column-gap: 20px;
+    column-rule: 2px solid #000;
+}

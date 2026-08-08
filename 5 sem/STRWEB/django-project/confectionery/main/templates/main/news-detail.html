@@ -1,0 +1,16 @@
+{% extends 'main/default-layout.html' %}
+
+{% block title %}
+    Новости
+{% endblock %}
+
+{% block content %}
+    <h2>{{ news.title }}</h2>
+    <img src="{{ news.img.url }}" width="350px" height="300px">
+    <p></p>
+    <span>{{ news.summary }}</span>
+    <hr>
+    <article id="news-text">
+        {{ news.text }}
+    </article>
+{% endblock %}

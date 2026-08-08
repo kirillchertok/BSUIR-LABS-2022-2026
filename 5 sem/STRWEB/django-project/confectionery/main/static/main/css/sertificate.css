@@ -1,0 +1,128 @@
+.certificate {
+    position: relative;
+    width: 800px;
+    height: 1131px;
+    margin: 50px auto;
+    padding: 40px;
+    background-color: white;
+    border: 30px solid transparent;
+    border-image: url('../img/border.jpg') 30 round;
+    background-image: url('../img/planet.png');
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.header h1 {
+    font-size: 28px;
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+.header h2 {
+    font-size: 36px;
+    color: #c0392b;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.header p {
+    font-size: 18px;
+    color: #333;
+}
+
+.content {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.content p {
+    font-size: 20px;
+    color: #333;
+    margin: 10px 0;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 500px;
+}
+
+.footer p {
+    font-size: 17px;
+    font-weight: 400;
+    color: #555;
+    margin: 8px 0;
+}
+
+@media (max-width: 400px) {
+    .certificate {
+        width: 250px;
+        height: 400px;
+        margin: 20px;
+        padding: 5px;
+        border: 15px solid transparent;
+        border-image: url('../img/border.jpg') 15 round; 
+    }
+    .header {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    
+    .header h1 {
+        font-size: 18px;
+        color: #e74c3c;
+        font-weight: bold;
+    }
+    
+    .header h2 {
+        font-size: 16px;
+        color: #c0392b;
+        font-weight: bold;
+        margin: 10px 0;
+    }
+    
+    .header p {
+        font-size: 10px;
+        color: #333;
+    }
+    
+    .content {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    
+    .content p {
+        font-size: 10px;
+        color: #333;
+        margin: 10px 0;
+    }
+    
+    .footer {
+        text-align: center;
+        margin-top: 5px;
+    }
+    
+    .footer p {
+        font-size: 10px;
+        font-weight: 400;
+        color: #555;
+        margin: 8px 0;
+    }
+}
+
+.certificate::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.8));
+    z-index: -1;
+}

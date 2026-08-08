@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             xmlns:models="clr-namespace:Books.ViewModels"
+             xmlns:converters="clr-namespace:Books.ValueConverters"
+             xmlns:entities="clr-namespace:Books.Domain.Entities;assembly=Books.Domain"
+             x:Class="Books.Pages.AuthorPage"
+             x:DataType="models:AuthorViewModel"
+             Title="AuthorPage">
+
+    <ContentPage.Behaviors>
+
+        <toolkit:EventToCommandBehavior EventName="Loaded"
+                                        Command="{Binding UpdateAuthorListCommand}"/>
+        <toolkit:EventToCommandBehavior EventName="NavigatedTo"
+                                        Command="{Binding UpdateAuthorListCommand}"/>
+    </ContentPage.Behaviors>
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="Add Auhtor" Command="{Binding AddAuthorCommand}"/>
+        <ToolbarItem Text="Add Book" Command="{Binding AddBookCommand}"/>
+        <ToolbarItem Text="Update Author" Command="{Binding UpdateAuthorCommand}"/>
+        <ToolbarItem Text="Delete Author" Command="{Binding DeleteAuthorCommand}"/>
+    </ContentPage.ToolbarItems>
+
+    <ContentPage.Resources>
+        <converters:PositionToColorValueConverter x:Key="PositionToColor"/>
+        <converters:RateToColorValueConverter x:Key="IsNotNull"/>
+        <converters:IdToImageSourceConverter x:Key="IdToImageSource"/>
+    </ContentPage.Resources>
+
+    <ScrollView>
+        <VerticalStackLayout>
+            <Picker
+                ItemsSource="{Binding Authors}"
+                ItemDisplayBinding="{Binding FirstName}"
+                SelectedItem="{Binding SelectedAuthor}">
+                <Picker.Behaviors>
+                    <toolkit:EventToCommandBehavior EventName="SelectedIndexChanged"
+                                        Command="{Binding UpdateBookListCommand}"/>
+                </Picker.Behaviors>
+            </Picker>
+
+            <Frame IsVisible="{Binding SelectedAuthor.FirstName, Converter={StaticResource IsNotNull}}">
+               
+                <VerticalStackLayout>
+                    <HorizontalStackLayout Spacing="5">
+                        <Label Text="Id"/>
+                        <Label Text="{Binding SelectedAuthor.Id}"/>
+                    </HorizontalStackLayout>
+                    <HorizontalStackLayout Spacing="5">
+                        <Label Text="FirstName:"/>
+                        <Label Text="{Binding SelectedAuthor.FirstName}"/>
+                    </HorizontalStackLayout>
+                    <HorizontalStackLayout Spacing="5">
+                        <Label Text="LastName:"/>
+                        <Label Text="{Binding SelectedAuthor.LastName}"/>
+                    </HorizontalStackLayout>
+                    <HorizontalStackLayout Spacing="5">
+                        <Label Text="DateOfBitrh:"/>
+                        <Label Text="{Binding SelectedAuthor.DateOfBirth}"/>
+                    </HorizontalStackLayout>
+                    <HorizontalStackLayout Spacing="5">
+                        <Label Text="Age:"/>
+                        <Label Text="{Binding SelectedAuthor.Age}"/>
+                    </HorizontalStackLayout>
+                </VerticalStackLayout>
+            </Frame>
+
+            <CollectionView ItemsSource="{Binding Books}" IsVisible="{Binding SelectedAuthor, Converter={StaticResource IsNotNull}}">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="entities:Book">
+
+                        <Frame Margin="5" Padding="5" BorderColor="{Binding Rating, Converter={StaticResource PositionToColor}}">
+                            <Frame.GestureRecognizers>
+                                <TapGestureRecognizer 
+                                     Command="{Binding Source={RelativeSource AncestorType={x:Type models:AuthorViewModel}},
+                                     Path=ShowDetailsCommand}" 
+                                     CommandParameter="{Binding}"
+                                />
+                            </Frame.GestureRecognizers>
+
+                            <HorizontalStackLayout Spacing="3">
+                                <Frame Margin="5"
+                               BorderColor="Black"
+                               CornerRadius="50"
+                               HeightRequest="110"
+                               WidthRequest="110"
+                               IsClippedToBounds="True" 
+                               HorizontalOptions="Center"
+                               VerticalOptions="Center">
+                                    <Image
+                                    Aspect="AspectFill"
+                                    HeightRequest="70"
+                                    WidthRequest="70"
+                                    Source="{Binding Id, Converter={StaticResource IdToImageSource}}"></Image>
+                                </Frame>
+
+                                <StackLayout Orientation="Vertical">
+                                    <Label Text="{Binding Title}" FontSize="16" />
+                                    <Label Text="{Binding Description}" FontSize="14" />
+                                    <Label Text="{Binding Rating}" FontSize="12" />
+                                    <Label Text="{Binding Id}" FontSize="12" />
+                                    <Label Text="{Binding DatePublished, StringFormat='{0:dd/MM/yyyy}'}" FontSize="12" />
+                                </StackLayout>
+
+                            </HorizontalStackLayout>
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

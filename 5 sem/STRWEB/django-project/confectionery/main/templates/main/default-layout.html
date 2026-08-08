@@ -1,0 +1,103 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="KirillChertok" content="Сайт кондитерской">
+    <meta name="description" content="Сайт кондитероской в Минске с самыми вкусными тортами">
+    <title>{% block title %}{% endblock %}</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="shortcut icon" href="../../static/main/img/icon-without-background.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="{% static 'fontawesomefree/css/fontawesome.css' %}" rel="stylesheet" type="text/css">
+    <link href="{% static 'fontawesomefree/css/brands.css' %}" rel="stylesheet" type="text/css">
+    <link href="{% static 'fontawesomefree/css/solid.css' %}" rel="stylesheet" type="text/css">
+
+    <link rel="stylesheet" href="{% static 'main/css/global.css' %}">
+    <link rel="stylesheet" href="{% static 'main/css/default-styles.css' %}">
+    <link rel="stylesheet" href="{% static 'main/css/products.css' %}">
+    <link rel="stylesheet" href="{% static 'main/css/about.css' %}">
+    <link rel="stylesheet" href="{% static 'main/css/news.css' %}">
+    <link rel="stylesheet" href="{% static 'main/css/news-detail.css' %}">
+    <link rel="stylesheet" href="{% static 'main/css/qa.css' %}">
+    <link rel="stylesheet" href="{% static 'main/css/employees.css' %}">
+    <link rel="stylesheet" href="{% static 'main/css/privacy.css' %}">
+    <link rel="stylesheet" href="{% static 'main/css/vacancies.css' %}">
+    <link rel="stylesheet" href="{% static 'main/css/feedback.css' %}">
+    <link rel="stylesheet" href="{% static 'main/css/discounts.css' %}">
+    <link rel="stylesheet" href="{% static 'main/css/table.css' %}">
+    <link rel="stylesheet" href="{% static 'main/css/sertificate.css' %}">
+    <link rel="stylesheet" href="{% static 'main/css/animation.css' %}">
+    <link rel="stylesheet" href="{% static 'main/css/loader.css' %}">
+    <link rel="stylesheet" href="{% static 'main/css/types.css' %}">
+</head>
+<body>
+    <header class="default-header">
+        <a href="{% url 'main' %}" class="icon">
+            <img src="../../../main/static/main/img/icon.png" alt="logo-img" style="width: 50px; height: 50px;">
+        </a>
+        <nav class="default-navigation">
+            <a href="{% url 'sign-in' %}" id="account">
+                <span>Aккаунт</span>
+            </a>
+            <a href="{% url 'about-company' %}">
+                <span>О компании</span>
+            </a>
+            <a href="{% url 'news' %}">
+                <span>Новости</span>
+            </a>
+            <a href="{% url 'qas' %}">
+                <span>QAs</span>
+            </a>
+            <a href="{% url 'employees' %}">
+                <span>Сотрудники</span>
+            </a>
+            <a href="{% url 'privacy-policy' %}">
+                <span>Политика конфиденсальности</span>
+            </a>
+            <a href="{% url 'vacancies' %}">
+                <span>Вакансии</span>
+            </a>
+            <a href="{% url 'types' %}">
+                <span>Виды изделий</span>
+            </a>
+            <a href="{% url 'products' %}">
+                <span>Изделия</span>
+            </a>
+            <a href="{% url 'codes' %}">
+                <span>Акции</span>
+            </a>
+            <a href="{% url 'feedbacks' %}">
+                <span>Отзывы</span>
+            </a>
+            <a href="{% url 'create-order' %}">
+                <span>Заказ</span>
+            </a>
+            <a href="{% url 'tags-page' %}">
+                <span>Страница с тэгами</span>
+            </a>
+        </nav>
+    </header>
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+    <footer>
+        <p>Я не знаю, что сюда написать, но это footer</p>
+    </footer>
+    <script src="../../static/main/js/timer.js"></script>
+    <script src="../../static/main/js/taskClasses.js"></script>
+    <script src="../../static/main/js/loginBirthday.js"></script>
+    <script src="../../static/main/js/product.js"></script>
+    <script src="../../static/main/js/changeStyle.js"></script>
+    <script src="../../static/main/js/animation.js"></script>
+    <script src="../../static/main/js/api.js"></script>
+    <script src="../../static/main/js/slider.js"></script>
+    <script src="../../static/main/js/employees.js"></script>
+    <script src="../../static/main/js/graphics.js"></script>
+</body>
+</html>

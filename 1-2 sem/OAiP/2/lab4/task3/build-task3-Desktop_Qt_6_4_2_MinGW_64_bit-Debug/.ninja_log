@@ -1,0 +1,24 @@
+# ninja log v5
+15	392	7335242603964901	C:/253506/OAiP/2/lab4/task3/build-task3-Desktop_Qt_6_4_2_MinGW_64_bit-Debug/task3_autogen/mocs_compilation.cpp	b247537ad8f1a88a
+15	392	7335242603964901	task3_autogen/mocs_compilation.cpp	b247537ad8f1a88a
+15	392	7335242603964901	task3_autogen/timestamp	b247537ad8f1a88a
+409	2317	7335242623234623	CMakeFiles/task3.dir/parser.cpp.obj	b39c8abbf1dfd390
+15	392	7335242603964901	C:/253506/OAiP/2/lab4/task3/build-task3-Desktop_Qt_6_4_2_MinGW_64_bit-Debug/task3_autogen/timestamp	b247537ad8f1a88a
+405	7051	7335242670437318	CMakeFiles/task3.dir/mainwindow.cpp.obj	3ecb5634c438f389
+539	1931	7027607462051567	CMakeFiles/task3.dir/main.cpp.obj	f68f138292a878fc
+536	1890	7027607461631523	CMakeFiles/task3.dir/task3_autogen/mocs_compilation.cpp.obj	992edce96f205002
+7051	9868	7335242698645799	task3.exe	96bd6f8f93b30a0a
+31	332	7335248136240865	task3_autogen/timestamp	b247537ad8f1a88a
+31	332	7335248136240865	task3_autogen/mocs_compilation.cpp	b247537ad8f1a88a
+31	332	7335248136240865	C:/253506/OAiP/2/lab4/task3/build-task3-Desktop_Qt_6_4_2_MinGW_64_bit-Debug/task3_autogen/timestamp	b247537ad8f1a88a
+31	332	7335248136240865	C:/253506/OAiP/2/lab4/task3/build-task3-Desktop_Qt_6_4_2_MinGW_64_bit-Debug/task3_autogen/mocs_compilation.cpp	b247537ad8f1a88a
+346	2277	7335248155709642	CMakeFiles/task3.dir/parser.cpp.obj	b39c8abbf1dfd390
+353	6678	7335248199556439	CMakeFiles/task3.dir/mainwindow.cpp.obj	3ecb5634c438f389
+6678	9548	7335248228324622	task3.exe	96bd6f8f93b30a0a
+11	205	7335306062322151	task3_autogen/timestamp	b247537ad8f1a88a
+11	205	7335306062322151	task3_autogen/mocs_compilation.cpp	b247537ad8f1a88a
+11	205	7335306062322151	C:/253506/OAiP/2/lab4/task3/build-task3-Desktop_Qt_6_4_2_MinGW_64_bit-Debug/task3_autogen/timestamp	b247537ad8f1a88a
+11	205	7335306062322151	C:/253506/OAiP/2/lab4/task3/build-task3-Desktop_Qt_6_4_2_MinGW_64_bit-Debug/task3_autogen/mocs_compilation.cpp	b247537ad8f1a88a
+216	1402	7335306074308331	CMakeFiles/task3.dir/parser.cpp.obj	b39c8abbf1dfd390
+219	4448	7335306104654621	CMakeFiles/task3.dir/mainwindow.cpp.obj	3ecb5634c438f389
+4448	6450	7335306124717101	task3.exe	96bd6f8f93b30a0a

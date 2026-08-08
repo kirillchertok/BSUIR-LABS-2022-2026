@@ -1,0 +1,20 @@
+# ninja log v5
+13	209	7012131382943660	taks2_autogen/timestamp	97f65ce78b900c38
+13	209	7012131382943660	taks2_autogen/mocs_compilation.cpp	97f65ce78b900c38
+544	582	7011366722072861	CMakeFiles/taks2.dir/iterator.cpp.obj	9af8adf69a88532d
+13	209	7012131382943660	C:/253506/OAiP/2/lab3/taks2/build-taks2-Desktop_Qt_6_4_2_MinGW_64_bit-Debug/taks2_autogen/timestamp	97f65ce78b900c38
+541	825	7011366724506837	CMakeFiles/taks2.dir/vector.cpp.obj	fe20cf63e742d714
+13	209	7012131382943660	C:/253506/OAiP/2/lab3/taks2/build-taks2-Desktop_Qt_6_4_2_MinGW_64_bit-Debug/taks2_autogen/mocs_compilation.cpp	97f65ce78b900c38
+550	584	7011366722092971	CMakeFiles/taks2.dir/pair.cpp.obj	1260fda88ddf918a
+722	3053	7012120024049645	CMakeFiles/taks2.dir/taks2_autogen/mocs_compilation.cpp.obj	e7e8433fac1e01b0
+726	3063	7012120024144280	CMakeFiles/taks2.dir/main.cpp.obj	7e46bcb420ddb911
+218	2615	7012131407011273	CMakeFiles/taks2.dir/mainwindow.cpp.obj	b702a059e8c75a87
+2615	2790	7012131408741891	taks2.exe	a908fddd14e901f8
+223	2255	7012131403411277	CMakeFiles/taks2.dir/dialogadd.cpp.obj	432cefa78abb24be
+15	265	7012988374321395	taks2_autogen/timestamp	97f65ce78b900c38
+15	265	7012988374321395	taks2_autogen/mocs_compilation.cpp	97f65ce78b900c38
+15	265	7012988374321395	C:/253506/OAiP/2/lab3/taks2/build-taks2-Desktop_Qt_6_4_2_MinGW_64_bit-Debug/taks2_autogen/timestamp	97f65ce78b900c38
+15	265	7012988374321395	C:/253506/OAiP/2/lab3/taks2/build-taks2-Desktop_Qt_6_4_2_MinGW_64_bit-Debug/taks2_autogen/mocs_compilation.cpp	97f65ce78b900c38
+278	2262	7012988394291482	CMakeFiles/taks2.dir/dialogadd.cpp.obj	432cefa78abb24be
+275	2590	7012988397552924	CMakeFiles/taks2.dir/mainwindow.cpp.obj	b702a059e8c75a87
+2590	2824	7012988399864461	taks2.exe	ef54dde70b949a44

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="_253502_Chertok.Сalculator"
+             Title="Сalculator">
+    <StackLayout>
+        <Entry />
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <Button BackgroundColor="White" TextColor="Black" Text="MC" Grid.Column="0" Grid.Row="2" FontSize="36" />
+            <Button BackgroundColor="White" TextColor="Black" Text="MR" Grid.Column="1" Grid.Row="2" FontSize="36"  x:Name="memoryRecalButton"/>
+            <Button BackgroundColor="White" TextColor="Black" Text="MS" Grid.Column="2" Grid.ColumnSpan="2" Grid.Row="2" FontSize="36" />
+
+            <Button BackgroundColor="White" TextColor="Black" Text="%" Grid.Column="0" Grid.Row="3" FontSize="36" />
+            <Button BackgroundColor="White" TextColor="Black" Text="sin" Grid.Column="1" Grid.Row="3" FontSize="36" />
+            <Button BackgroundColor="White" TextColor="Black" Text="C" Grid.Column="2" Grid.Row="3" FontSize="36" />
+            <Button BackgroundColor="White" TextColor="Black" Text="?-" Grid.Column="3" Grid.Row="3" FontSize="36" />
+
+            <Button BackgroundColor="White" TextColor="Black" Text="1/x" Grid.Column="0" Grid.Row="4" FontSize="36" />
+            <Button BackgroundColor="White" TextColor="Black" Text="x^2" Grid.Column="1" Grid.Row="4" FontSize="36" />
+            <Button BackgroundColor="White" TextColor="Black" Text="sqrt(x)" Grid.Column="2" Grid.Row="4" FontSize="36" />
+            <Button BackgroundColor="White" TextColor="Black" Text="/" Grid.Column="3" Grid.Row="4" FontSize="36" />
+
+            <Button BackgroundColor="White" TextColor="Black" Text="7" Grid.Column="0" Grid.Row="5" FontSize="36" />
+            <Button BackgroundColor="White" TextColor="Black" Text="8" Grid.Column="1" Grid.Row="5" FontSize="36" />
+            <Button BackgroundColor="White" TextColor="Black" Text="9" Grid.Column="2" Grid.Row="5" FontSize="36" />
+            <Button BackgroundColor="White" TextColor="Black" Text="*" Grid.Column="3" Grid.Row="5" FontSize="36" />
+
+            <Button BackgroundColor="White" TextColor="Black" Text="4" Grid.Column="0" Grid.Row="6" FontSize="36"/>
+            <Button BackgroundColor="White" TextColor="Black" Text="5" Grid.Column="1" Grid.Row="6" FontSize="36" />
+            <Button BackgroundColor="White" TextColor="Black" Text="6" Grid.Column="2" Grid.Row="6" FontSize="36" />
+            <Button BackgroundColor="White" TextColor="Black" Text="-" Grid.Column="3" Grid.Row="6" FontSize="36" />
+
+            <Button BackgroundColor="White" TextColor="Black" Text="1" Grid.Column="0" Grid.Row="7" FontSize="36" />
+            <Button BackgroundColor="White" TextColor="Black" Text="2" Grid.Column="1" Grid.Row="7" FontSize="36" />
+            <Button BackgroundColor="White" TextColor="Black" Text="3" Grid.Column="2" Grid.Row="7" FontSize="36" />
+            <Button BackgroundColor="White" TextColor="Black" Text="+" Grid.Column="3" Grid.Row="7" FontSize="36" />
+
+            <Button BackgroundColor="White" TextColor="Black" Text="+-" Grid.Column="0" Grid.Row="8" FontSize="36" />
+            <Button BackgroundColor="White" TextColor="Black" Text="0" Grid.Column="1" Grid.Row="8" FontSize="36" />
+            <Button BackgroundColor="White" TextColor="Black" Text="," Grid.Column="2" Grid.Row="8" FontSize="36" />
+            <Button BackgroundColor="White" TextColor="Black" Text="=" Grid.Column="3" Grid.Row="8" FontSize="36" />
+        </Grid>
+    </StackLayout>
+</ContentPage>

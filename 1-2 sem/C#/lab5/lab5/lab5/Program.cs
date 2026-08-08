@@ -1,0 +1,14 @@
+﻿using lab5;
+lab5.Airport airport = new Airport();
+airport.createperson("4141 2222 4444 5555", "Kirill", 18);
+airport.addticket("первый класс");
+airport.addticket("бизнесс класс");
+airport.addticket("эконом класс");
+Console.WriteLine($"Имя : {airport.persons.GetName()}");
+Console.WriteLine($"Номер паспорта : {airport.persons.GetPassNum()}");
+Console.WriteLine($"Возраст : {airport.persons.GetAge()}");
+Console.WriteLine($"Куплено билетов : {airport.persons.tickets.getall()}");
+Console.WriteLine($"Куплено эконом класса : {airport.persons.tickets.geteconom()}");
+Console.WriteLine($"Куплено бизнесс класса : {airport.persons.tickets.getbusiness()}");
+Console.WriteLine($"Куплено первый класса : {airport.persons.tickets.getfirst()}");
+Console.WriteLine($"Куплено билетов на сумму : {airport.persons.tickets.getallcost()}");

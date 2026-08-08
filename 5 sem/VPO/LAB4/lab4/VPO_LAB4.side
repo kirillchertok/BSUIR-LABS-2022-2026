@@ -1,0 +1,870 @@
+{
+  "id": "40e810b4-9d21-4e8c-8e5e-e391ff40d497",
+  "version": "2.0",
+  "name": "VPO_LAB4",
+  "url": "https://kpfu.ru/",
+  "tests": [{
+    "id": "3f5af7ba-e85b-4c62-bfb9-05ae91044eb3",
+    "name": "Login form",
+    "commands": [{
+      "id": "7af0a088-4cb5-43e0-928a-2f428a132257",
+      "comment": "",
+      "command": "open",
+      "target": "https://kpfu.ru/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8ead9504-b734-4c85-a712-84d1a2fe1c4e",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1550x838",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "25ce1fcc-e3d1-4191-b579-9ce9b538a589",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Личный кабинет",
+      "targets": [
+        ["linkText=Личный кабинет", "linkText"],
+        ["css=.service-links > .lk-link", "css:finder"],
+        ["xpath=//a[contains(text(),'Личный кабинет')]", "xpath:link"],
+        ["xpath=//div[@id='top-panel']/div/div[2]/a", "xpath:idRelative"],
+        ["xpath=//div[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Личный кабинет')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "89483045-fc71-4e47-9924-de3c936cd4d5",
+      "comment": "",
+      "command": "click",
+      "target": "css=input:nth-child(5)",
+      "targets": [
+        ["css=input:nth-child(5)", "css:finder"],
+        ["xpath=//input[@value='Отправить']", "xpath:attributes"],
+        ["xpath=//form[@id='eu_enter']/input[3]", "xpath:idRelative"],
+        ["xpath=//div[2]/form/input[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f385f773-0080-486a-9388-b01aca8f912d",
+      "comment": "",
+      "command": "click",
+      "target": "id=eu_enter",
+      "targets": [
+        ["id=eu_enter", "id"],
+        ["css=#eu_enter", "css:finder"],
+        ["xpath=//form[@id='eu_enter']", "xpath:attributes"],
+        ["xpath=//div[@id='login-modal']/form", "xpath:idRelative"],
+        ["xpath=//div[2]/form", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a042f147-2420-4fc9-b832-96aa950f2606",
+      "comment": "",
+      "command": "verifyText",
+      "target": "css=.label:nth-child(1)",
+      "targets": [
+        ["css=.label:nth-child(1)", "css:finder"],
+        ["xpath=//form[@id='eu_enter']/label", "xpath:idRelative"],
+        ["xpath=//label", "xpath:position"],
+        ["xpath=//label[contains(.,'Ваш логин')]", "xpath:innerText"]
+      ],
+      "value": "Ваш логин"
+    }, {
+      "id": "375b497f-e587-412a-8f68-5deb8bd05bcc",
+      "comment": "",
+      "command": "click",
+      "target": "name=p_login",
+      "targets": [
+        ["name=p_login", "name"],
+        ["css=#eu_enter > input:nth-child(2)", "css:finder"],
+        ["xpath=//input[@name='p_login']", "xpath:attributes"],
+        ["xpath=//form[@id='eu_enter']/input", "xpath:idRelative"],
+        ["xpath=//div[2]/form/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "eab893fd-8419-4e5a-bd7b-000487687281",
+      "comment": "",
+      "command": "type",
+      "target": "name=p_login",
+      "targets": [
+        ["name=p_login", "name"],
+        ["css=#eu_enter > input:nth-child(2)", "css:finder"],
+        ["xpath=//input[@name='p_login']", "xpath:attributes"],
+        ["xpath=//form[@id='eu_enter']/input", "xpath:idRelative"],
+        ["xpath=//div[2]/form/input", "xpath:position"]
+      ],
+      "value": "123"
+    }, {
+      "id": "92dd2d32-ae51-460b-b782-1d1f4d4e6ea6",
+      "comment": "",
+      "command": "click",
+      "target": "css=input:nth-child(5)",
+      "targets": [
+        ["css=input:nth-child(5)", "css:finder"],
+        ["xpath=//input[@value='Отправить']", "xpath:attributes"],
+        ["xpath=//form[@id='eu_enter']/input[3]", "xpath:idRelative"],
+        ["xpath=//div[2]/form/input[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0424c796-5b43-4187-9c84-781509511a77",
+      "comment": "",
+      "command": "click",
+      "target": "id=login-modal",
+      "targets": [
+        ["id=login-modal", "id"],
+        ["css=#login-modal", "css:finder"],
+        ["xpath=//div[@id='login-modal']", "xpath:attributes"],
+        ["xpath=//div[13]/div/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "bf294af1-c746-4408-b5af-6791229bf0eb",
+      "comment": "",
+      "command": "verifyText",
+      "target": "id=login-modal",
+      "targets": [
+        ["id=login-modal", "id"],
+        ["css=#login-modal", "css:finder"],
+        ["xpath=//div[@id='login-modal']", "xpath:attributes"],
+        ["xpath=//div[13]/div/div[2]", "xpath:position"]
+      ],
+      "value": "Ваш логинВаш пароль\\nЗабыли пароль?"
+    }, {
+      "id": "a5cc3318-6a5c-4aa9-8371-6bacf168bd22",
+      "comment": "",
+      "command": "click",
+      "target": "id=eu_enter",
+      "targets": [
+        ["id=eu_enter", "id"],
+        ["css=#eu_enter", "css:finder"],
+        ["xpath=//form[@id='eu_enter']", "xpath:attributes"],
+        ["xpath=//div[@id='login-modal']/form", "xpath:idRelative"],
+        ["xpath=//div[2]/form", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5c58e92f-52fd-49d4-8124-b4efedfc16ac",
+      "comment": "",
+      "command": "click",
+      "target": "name=p_login",
+      "targets": [
+        ["name=p_login", "name"],
+        ["css=#eu_enter > input:nth-child(2)", "css:finder"],
+        ["xpath=//input[@name='p_login']", "xpath:attributes"],
+        ["xpath=//form[@id='eu_enter']/input", "xpath:idRelative"],
+        ["xpath=//div[2]/form/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "02c3a7cf-ce69-4443-bbb0-1c7f19859004",
+      "comment": "",
+      "command": "type",
+      "target": "name=p_login",
+      "targets": [
+        ["name=p_login", "name"],
+        ["css=#eu_enter > input:nth-child(2)", "css:finder"],
+        ["xpath=//input[@name='p_login']", "xpath:attributes"],
+        ["xpath=//form[@id='eu_enter']/input", "xpath:idRelative"],
+        ["xpath=//div[2]/form/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4a1d8048-8815-4c4e-9e84-ce630563755c",
+      "comment": "",
+      "command": "click",
+      "target": "name=p_pass",
+      "targets": [
+        ["name=p_pass", "name"],
+        ["css=input:nth-child(4)", "css:finder"],
+        ["xpath=//input[@name='p_pass']", "xpath:attributes"],
+        ["xpath=//form[@id='eu_enter']/input[2]", "xpath:idRelative"],
+        ["xpath=//div[2]/form/input[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e57619f9-d66d-4038-97a2-16d40781a3de",
+      "comment": "",
+      "command": "type",
+      "target": "name=p_pass",
+      "targets": [
+        ["name=p_pass", "name"],
+        ["css=input:nth-child(4)", "css:finder"],
+        ["xpath=//input[@name='p_pass']", "xpath:attributes"],
+        ["xpath=//form[@id='eu_enter']/input[2]", "xpath:idRelative"],
+        ["xpath=//div[2]/form/input[2]", "xpath:position"]
+      ],
+      "value": "123"
+    }, {
+      "id": "20af79c0-1610-40b8-9754-d0b91c94c6ae",
+      "comment": "",
+      "command": "click",
+      "target": "css=input:nth-child(5)",
+      "targets": [
+        ["css=input:nth-child(5)", "css:finder"],
+        ["xpath=//input[@value='Отправить']", "xpath:attributes"],
+        ["xpath=//form[@id='eu_enter']/input[3]", "xpath:idRelative"],
+        ["xpath=//div[2]/form/input[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "90d383ed-e792-4bf7-ba7e-27bd5ec4725d",
+      "comment": "",
+      "command": "click",
+      "target": "id=login-modal",
+      "targets": [
+        ["id=login-modal", "id"],
+        ["css=#login-modal", "css:finder"],
+        ["xpath=//div[@id='login-modal']", "xpath:attributes"],
+        ["xpath=//div[13]/div/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3396f642-7cae-419a-b170-051f25ce14a5",
+      "comment": "",
+      "command": "verifyText",
+      "target": "css=.label:nth-child(1)",
+      "targets": [
+        ["css=.label:nth-child(1)", "css:finder"],
+        ["xpath=//form[@id='eu_enter']/label", "xpath:idRelative"],
+        ["xpath=//label", "xpath:position"],
+        ["xpath=//label[contains(.,'Ваш логин')]", "xpath:innerText"]
+      ],
+      "value": "Ваш логин"
+    }]
+  }, {
+    "id": "ada8f38c-b910-41ed-8267-ca91caff1b3e",
+    "name": "review form",
+    "commands": [{
+      "id": "6224561c-c53d-44c1-b098-2dcb6be0c1c0",
+      "comment": "",
+      "command": "open",
+      "target": "https://kpfu.ru/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8c7ebb1b-889b-465b-af11-54444340f2ab",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "550x696",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3dcd6c1f-cbe3-425f-aa21-a9e7722cc096",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.bi-envelope-fill",
+      "targets": [
+        ["css=.bi-envelope-fill", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "1796263f-c65a-4bf2-b308-d04722996509",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.bi-envelope-fill",
+      "targets": [
+        ["css=.bi-envelope-fill", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "387ffef0-fc31-4ecd-af53-b96c9e28a12c",
+      "comment": "",
+      "command": "click",
+      "target": "css=.bi-envelope-fill",
+      "targets": [
+        ["css=.bi-envelope-fill", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "8e0f86eb-d4ee-438b-a6e5-ea7ebb3e84a6",
+      "comment": "",
+      "command": "click",
+      "target": "css=div:nth-child(10) > div > div",
+      "targets": [
+        ["css=div:nth-child(10) > div > div", "css:finder"],
+        ["xpath=//div[@onclick=\"submit_conf('775366449,299063686656862248693348037287','5EB332286D3CD5C3761949B1520D6ACD');\"]", "xpath:attributes"],
+        ["xpath=//div[@id='ss_content']/div[2]/div/div/div/div[2]/form/div[4]/div/div", "xpath:idRelative"],
+        ["xpath=//div[4]/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "ddb692b5-a9dc-40d3-b9e8-7af6579a5ab9",
+    "name": "review form 2",
+    "commands": [{
+      "id": "28c31718-9252-48ea-97af-8e5c09363a11",
+      "comment": "",
+      "command": "open",
+      "target": "https://kpfu.ru/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9fa11b63-0452-4faf-8861-5cddf8e14532",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "550x696",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "fa7a0339-38d1-4560-a2ae-1b7d2d3997f2",
+      "comment": "",
+      "command": "click",
+      "target": "css=.bi-envelope-fill > path",
+      "targets": [
+        ["css=.bi-envelope-fill > path", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "ab238f09-c772-493a-9136-9a2478592951",
+      "comment": "",
+      "command": "click",
+      "target": "name=p_val",
+      "targets": [
+        ["name=p_val", "name"],
+        ["css=textarea", "css:finder"],
+        ["xpath=//textarea[@name='p_val']", "xpath:attributes"],
+        ["xpath=//div[@id='ss_content']/div[2]/div/div/div/div[2]/form/div[3]/textarea", "xpath:idRelative"],
+        ["xpath=//textarea", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ccb31994-8599-42c9-84d0-fc06268fe384",
+      "comment": "",
+      "command": "type",
+      "target": "name=p_val",
+      "targets": [
+        ["name=p_val", "name"],
+        ["css=textarea", "css:finder"],
+        ["xpath=//textarea[@name='p_val']", "xpath:attributes"],
+        ["xpath=//div[@id='ss_content']/div[2]/div/div/div/div[2]/form/div[3]/textarea", "xpath:idRelative"],
+        ["xpath=//textarea", "xpath:position"]
+      ],
+      "value": "Отзыв"
+    }, {
+      "id": "7ac97f58-2482-4006-ac0b-8f9f992de6ee",
+      "comment": "",
+      "command": "click",
+      "target": "css=div:nth-child(10) > div > div",
+      "targets": [
+        ["css=div:nth-child(10) > div > div", "css:finder"],
+        ["xpath=//div[@onclick=\"submit_conf('654311429,441118831748299292220618748208','A6AAC2F8D08D8B790BE5B07D701ABBD0');\"]", "xpath:attributes"],
+        ["xpath=//div[@id='ss_content']/div[2]/div/div/div/div[2]/form/div[4]/div/div", "xpath:idRelative"],
+        ["xpath=//div[4]/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6adba4c8-a9da-43c1-8060-4bec9c4c7faa",
+      "comment": "",
+      "command": "click",
+      "target": "css=.left_width",
+      "targets": [
+        ["css=.left_width", "css:finder"],
+        ["xpath=//div[@id='ss_content']/div[2]/div/div/div", "xpath:idRelative"],
+        ["xpath=//div[3]/div[2]/div/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "98edf98e-2390-4c19-ba4d-c8da8701901a",
+      "comment": "",
+      "command": "click",
+      "target": "css=.left_width",
+      "targets": [
+        ["css=.left_width", "css:finder"],
+        ["xpath=//div[@id='ss_content']/div[2]/div/div/div", "xpath:idRelative"],
+        ["xpath=//div[3]/div[2]/div/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d1be59e0-f106-4f3e-a387-14d48d7960ea",
+      "comment": "",
+      "command": "verifyText",
+      "target": "css=.menu_header:nth-child(2)",
+      "targets": [
+        ["css=.menu_header:nth-child(2)", "css:finder"],
+        ["xpath=//div[@id='ss_content']/div[2]/div/div/div/div[2]/div[2]", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div/div[2]/div[2]", "xpath:position"]
+      ],
+      "value": "Благодарим за участие!"
+    }]
+  }, {
+    "id": "a463f243-2389-49ee-b5de-e87f2ec6c4ed",
+    "name": "schedule form",
+    "commands": [{
+      "id": "7f434bcf-2821-4865-8f19-f2e23a1c20eb",
+      "comment": "",
+      "command": "open",
+      "target": "https://kpfu.ru/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "423204e7-076f-4dc8-8c6c-1f913f73f116",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1550x838",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3180c826-47f0-4aa2-8f31-2abf9e03d725",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Расписание",
+      "targets": [
+        ["linkText=Расписание", "linkText"],
+        ["css=.hoverable:nth-child(2) .column:nth-child(1) li:nth-child(6) > a", "css:finder"],
+        ["xpath=//a[contains(text(),'Расписание')]", "xpath:link"],
+        ["xpath=//div[@id='navbar']/ul/li[2]/div/div/ul/li[6]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://kpfu.ru/studentu/ucheba/raspisanie')]", "xpath:href"],
+        ["xpath=//li[2]/div/div/ul/li[6]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Расписание')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "47c76569-2be0-4f15-932a-a511c42ac0e3",
+      "comment": "",
+      "command": "click",
+      "target": "id=p_group_name",
+      "targets": [
+        ["id=p_group_name", "id"],
+        ["name=p_group_name", "name"],
+        ["css=#p_group_name", "css:finder"],
+        ["xpath=//input[@id='p_group_name']", "xpath:attributes"],
+        ["xpath=//div[@id='ss_content']/div[2]/div/div/form/div/div/div/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c118e32f-e6d9-4f9a-9b7c-e7905b1e10d5",
+      "comment": "",
+      "command": "type",
+      "target": "id=p_group_name",
+      "targets": [
+        ["id=p_group_name", "id"],
+        ["name=p_group_name", "name"],
+        ["css=#p_group_name", "css:finder"],
+        ["xpath=//input[@id='p_group_name']", "xpath:attributes"],
+        ["xpath=//div[@id='ss_content']/div[2]/div/div/form/div/div/div/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "123123"
+    }, {
+      "id": "1d26a222-d57e-4e49-95e9-67bea6e44687",
+      "comment": "",
+      "command": "click",
+      "target": "css=div:nth-child(1) > div > div > div:nth-child(3)",
+      "targets": [
+        ["css=div:nth-child(1) > div > div > div:nth-child(3)", "css:finder"],
+        ["xpath=//div[@onclick='submit_group();']", "xpath:attributes"],
+        ["xpath=//div[@id='ss_content']/div[2]/div/div/form/div/div/div/div/div[3]", "xpath:idRelative"],
+        ["xpath=//div/div/div/div/div[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e9fe190a-26b2-4fee-b30c-40ab5f8695b1",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=div:nth-child(1) > div > div > div:nth-child(3)",
+      "targets": [
+        ["css=div:nth-child(1) > div > div > div:nth-child(3)", "css:finder"],
+        ["xpath=//div[@onclick='submit_group();']", "xpath:attributes"],
+        ["xpath=//div[@id='ss_content']/div[2]/div/div/form/div/div/div/div/div[3]", "xpath:idRelative"],
+        ["xpath=//div/div/div/div/div[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7b0ea2f2-e7ee-44d0-849c-4d8941565a13",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=div:nth-child(1) > div > div > div:nth-child(3)",
+      "targets": [
+        ["css=div:nth-child(1) > div > div > div:nth-child(3)", "css:finder"],
+        ["xpath=//div[@onclick='submit_group();']", "xpath:attributes"],
+        ["xpath=//div[@id='ss_content']/div[2]/div/div/form/div/div/div/div/div[3]", "xpath:idRelative"],
+        ["xpath=//div/div/div/div/div[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "37b66d7c-c3b3-4ab4-9229-964248e4a8e1",
+      "comment": "",
+      "command": "click",
+      "target": "id=p_group_name",
+      "targets": [
+        ["id=p_group_name", "id"],
+        ["name=p_group_name", "name"],
+        ["css=#p_group_name", "css:finder"],
+        ["xpath=//input[@id='p_group_name']", "xpath:attributes"],
+        ["xpath=//div[@id='ss_content']/div[2]/div/div/form/div/div/div/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "62d3e5ff-e8a0-41e0-9e48-ff98df117d06",
+    "name": "internet form",
+    "commands": [{
+      "id": "dd6de5a8-7f84-4a4f-aed0-225acdf5b717",
+      "comment": "",
+      "command": "open",
+      "target": "https://kpfu.ru/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "71441b37-2699-48f6-8c1a-e815bd16d136",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1550x838",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "553c5eda-0b60-4b79-9be0-f54258fa6268",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Интернет-приемная",
+      "targets": [
+        ["linkText=Интернет-приемная", "linkText"],
+        ["css=.hoverable:nth-child(1) .column:nth-child(1) li:nth-child(7) > a", "css:finder"],
+        ["xpath=//a[contains(text(),'Интернет-приемная')]", "xpath:link"],
+        ["xpath=//div[@id='navbar']/ul/li/div/div/ul/li[7]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://kpfu.ru/about_university/internet-priemnaya')]", "xpath:href"],
+        ["xpath=//div/ul/li[7]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Интернет-приемная')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "24d1f6b2-e6b6-410e-b483-02bbab381d9a",
+      "comment": "",
+      "command": "selectFrame",
+      "target": "index=0",
+      "targets": [
+        ["index=0"]
+      ],
+      "value": ""
+    }, {
+      "id": "2e214923-6fda-4fc7-81c2-c9f1a63a72c1",
+      "comment": "",
+      "command": "selectFrame",
+      "target": "index=0",
+      "targets": [
+        ["index=0"]
+      ],
+      "value": ""
+    }, {
+      "id": "4be40d09-55f5-4391-92a0-d2a36d1f76c3",
+      "comment": "",
+      "command": "click",
+      "target": "css=.recaptcha-checkbox-border",
+      "targets": [
+        ["css=.recaptcha-checkbox-border", "css:finder"],
+        ["xpath=//span[@id='recaptcha-anchor']/div", "xpath:idRelative"],
+        ["xpath=//span/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0577861b-5356-424f-84b4-8340f18b1b8c",
+      "comment": "",
+      "command": "selectFrame",
+      "target": "relative=parent",
+      "targets": [
+        ["relative=parent"]
+      ],
+      "value": ""
+    }, {
+      "id": "30ab22f4-81e9-4ce0-8c1c-dfe0b58b7d7d",
+      "comment": "",
+      "command": "click",
+      "target": "id=p_agreement",
+      "targets": [
+        ["id=p_agreement", "id"],
+        ["name=p_agreement", "name"],
+        ["css=#p_agreement", "css:finder"],
+        ["xpath=//input[@id='p_agreement']", "xpath:attributes"],
+        ["xpath=//form[@id='myform1']/div[18]/input", "xpath:idRelative"],
+        ["xpath=//div[18]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "dc949537-e4a4-41c5-ac27-625f0429e7ce",
+      "comment": "",
+      "command": "click",
+      "target": "id=send_fio",
+      "targets": [
+        ["id=send_fio", "id"],
+        ["name=send_fio", "name"],
+        ["css=#send_fio", "css:finder"],
+        ["xpath=//input[@id='send_fio']", "xpath:attributes"],
+        ["xpath=//form[@id='myform1']/div[2]/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c4453fc2-1e4a-4fcf-b7d4-95e52f8c9334",
+      "comment": "",
+      "command": "type",
+      "target": "id=send_fio",
+      "targets": [
+        ["id=send_fio", "id"],
+        ["name=send_fio", "name"],
+        ["css=#send_fio", "css:finder"],
+        ["xpath=//input[@id='send_fio']", "xpath:attributes"],
+        ["xpath=//form[@id='myform1']/div[2]/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "Черток"
+    }, {
+      "id": "7dce2af5-998e-4488-9e30-f4633feaa6de",
+      "comment": "",
+      "command": "click",
+      "target": "css=.sub_but > div",
+      "targets": [
+        ["css=.sub_but > div", "css:finder"],
+        ["xpath=//form[@id='myform1']/div[19]/div", "xpath:idRelative"],
+        ["xpath=//div[19]/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d5ba4b15-b458-47f6-96b0-d4a41b2c75df",
+      "comment": "",
+      "command": "selectFrame",
+      "target": "relative=parent",
+      "targets": [
+        ["relative=parent"]
+      ],
+      "value": ""
+    }, {
+      "id": "ed0da032-40cc-4337-a42d-bf3c3cfb0556",
+      "comment": "",
+      "command": "click",
+      "target": "css=.left_width",
+      "targets": [
+        ["css=.left_width", "css:finder"],
+        ["xpath=//div[@id='ss_content']/div[2]/div/div/div", "xpath:idRelative"],
+        ["xpath=//div[3]/div[2]/div/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1e43a5c5-c8b6-4b17-848f-9d6eab947d9c",
+      "comment": "",
+      "command": "verifyText",
+      "target": "css=.left_width > div > div",
+      "targets": [
+        ["css=.left_width > div > div", "css:finder"],
+        ["xpath=//div[@id='ss_content']/div[2]/div/div/div/div/div", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div/div/div", "xpath:position"]
+      ],
+      "value": "Интернет-приемная"
+    }]
+  }, {
+    "id": "404174ee-1dce-49a9-881d-3086878e0bce",
+    "name": "links",
+    "commands": [{
+      "id": "3e431d17-ae9b-4a7d-abe1-52c0b66c4190",
+      "comment": "",
+      "command": "open",
+      "target": "https://kpfu.ru/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5e0fde06-f4c3-4b31-bf49-03184c617749",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1550x838",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b937a0a2-c479-4793-97ab-fb012c5d0ec6",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Сведения об образовательной организации",
+      "targets": [
+        ["linkText=Сведения об образовательной организации", "linkText"],
+        ["css=nav > .space-y-4 > li:nth-child(1) > a", "css:finder"],
+        ["xpath=//a[contains(text(),'Сведения об образовательной организации')]", "xpath:link"],
+        ["xpath=//div[@id='left-menu']/div/nav/ul/li/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://kpfu.ru/sveden')]", "xpath:href"],
+        ["xpath=//div[4]/div/div/div/nav/ul/li/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Сведения об образовательной организации')]", "xpath:innerText"]
+      ],
+      "value": "",
+      "opensWindow": true,
+      "windowHandleName": "win771",
+      "windowTimeout": 2000
+    }, {
+      "id": "e18fa742-d29c-4fef-aaa4-d50c7cdd83d7",
+      "comment": "",
+      "command": "storeWindowHandle",
+      "target": "root",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f1f6b298-743f-4844-87cc-432fb47b56c4",
+      "comment": "",
+      "command": "selectWindow",
+      "target": "handle=${win771}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "4a52c04e-788f-44e6-8916-5d8b6b2f5dcf",
+      "comment": "",
+      "command": "click",
+      "target": "css=h1",
+      "targets": [
+        ["css=h1", "css:finder"],
+        ["xpath=//div[@id='container_content']/div/h1", "xpath:idRelative"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'Сведения об образовательной организации')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "b16fcbb9-d860-4aa6-9ba0-f9356dffc360",
+      "comment": "",
+      "command": "verifyText",
+      "target": "css=h1",
+      "targets": [
+        ["css=h1", "css:finder"],
+        ["xpath=//div[@id='container_content']/div/h1", "xpath:idRelative"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'Сведения об образовательной организации')]", "xpath:innerText"]
+      ],
+      "value": "Сведения об образовательной организации"
+    }, {
+      "id": "c416564f-180f-4ec7-a3f7-5a913f896882",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "6310b111-b808-4961-b51e-eddc58d82bca",
+      "comment": "",
+      "command": "selectWindow",
+      "target": "handle=${root}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9e858082-eb17-4f94-a5c8-6200c904ae8b",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Независимая оценка качества образования",
+      "targets": [
+        ["linkText=Независимая оценка качества образования", "linkText"],
+        ["css=nav > .space-y-4 > li:nth-child(2) > a", "css:finder"],
+        ["xpath=//a[contains(text(),'Независимая оценка качества образования')]", "xpath:link"],
+        ["xpath=//div[@id='left-menu']/div/nav/ul/li[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://kpfu.ru/do/uchebnyj-process/nezavisimaya-ocenka-kachestva-obrazovaniya')]", "xpath:href"],
+        ["xpath=//div[4]/div/div/div/nav/ul/li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Независимая оценка качества образования')]", "xpath:innerText"]
+      ],
+      "value": "",
+      "opensWindow": true,
+      "windowHandleName": "win262",
+      "windowTimeout": 2000
+    }, {
+      "id": "daa7e865-a757-442a-972b-060e092a0576",
+      "comment": "",
+      "command": "selectWindow",
+      "target": "handle=${win262}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3c4e9974-492a-4a6d-8c24-983251af50e0",
+      "comment": "",
+      "command": "click",
+      "target": "css=.menu_header",
+      "targets": [
+        ["css=.menu_header", "css:finder"],
+        ["xpath=//div[@id='ss_content']/div[2]/div/div/div/div/h1", "xpath:idRelative"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'Независимая оценка качества образования')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "30327f10-7d7e-4dc3-9a25-59e51928c717",
+      "comment": "",
+      "command": "verifyText",
+      "target": "css=.menu_header",
+      "targets": [
+        ["css=.menu_header", "css:finder"],
+        ["xpath=//div[@id='ss_content']/div[2]/div/div/div/div/h1", "xpath:idRelative"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'Независимая оценка качества образования')]", "xpath:innerText"]
+      ],
+      "value": "Независимая оценка качества образования"
+    }, {
+      "id": "7eb9a2ba-cf38-4025-ace1-e37f2a4a9ec8",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5e61880a-d88f-49ef-ae87-6c9999e368db",
+      "comment": "",
+      "command": "selectWindow",
+      "target": "handle=${root}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "651e5ad3-6180-49e6-8f5f-b3b0cbb11e7d",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Электронная информационно-образовательная среда",
+      "targets": [
+        ["linkText=Электронная информационно-образовательная среда", "linkText"],
+        ["css=nav li:nth-child(3) > a", "css:finder"],
+        ["xpath=//a[contains(text(),'Электронная информационно-образовательная среда')]", "xpath:link"],
+        ["xpath=//div[@id='left-menu']/div/nav/ul/li[3]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://kpfu.ru/do/elektronnaya-informacionno-obrazovatelnaya-sreda')]", "xpath:href"],
+        ["xpath=//nav/ul/li[3]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Электронная информационно-образовательная среда')]", "xpath:innerText"]
+      ],
+      "value": "",
+      "opensWindow": true,
+      "windowHandleName": "win8936",
+      "windowTimeout": 2000
+    }, {
+      "id": "a8e0fc19-36a8-42e2-8248-5868968912a1",
+      "comment": "",
+      "command": "selectWindow",
+      "target": "handle=${win8936}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "62655a7c-c062-4754-b435-9818b7210f4b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.menu_header",
+      "targets": [
+        ["css=.menu_header", "css:finder"],
+        ["xpath=//div[@id='ss_content']/div[2]/div/div[2]/div/div/h1", "xpath:idRelative"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'Электронная информационно-образовательная среда')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "9e5943bf-03d8-4ca2-a51d-90598b35e5eb",
+      "comment": "",
+      "command": "verifyText",
+      "target": "css=.menu_header",
+      "targets": [
+        ["css=.menu_header", "css:finder"],
+        ["xpath=//div[@id='ss_content']/div[2]/div/div[2]/div/div/h1", "xpath:idRelative"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'Электронная информационно-образовательная среда')]", "xpath:innerText"]
+      ],
+      "value": "Электронная информационно-образовательная среда"
+    }]
+  }],
+  "suites": [{
+    "id": "66bbf245-8bf3-4611-b78e-5c8cd6124745",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["3f5af7ba-e85b-4c62-bfb9-05ae91044eb3"]
+  }],
+  "urls": ["https://kpfu.ru/"],
+  "plugins": []
+}

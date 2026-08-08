@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34024.191
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "253502_Chertok_lab2", "253503_Chertok_lab2\253502_Chertok_lab2.csproj", "{99FEB81D-613B-4283-9A03-380F31D49F2B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{99FEB81D-613B-4283-9A03-380F31D49F2B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99FEB81D-613B-4283-9A03-380F31D49F2B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99FEB81D-613B-4283-9A03-380F31D49F2B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99FEB81D-613B-4283-9A03-380F31D49F2B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {914C140B-FC95-44C8-BEB7-A481CE9E1137}
+	EndGlobalSection
+EndGlobal

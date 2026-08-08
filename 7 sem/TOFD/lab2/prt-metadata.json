@@ -1,0 +1,17 @@
+{
+  "name": "Poll Reward Token",
+  "symbol": "PRT",
+  "description": "Poll Reward Project Token",
+  "image": "https://blue-real-viper-357.mypinata.cloud/ipfs/bafkreihktrr2mhp6hj3ckloa5ywc746v75evjn3gr3rab3ufm22raly2zu",
+  "attributes": [
+    { "trait_type": "Utility", "value": "Governance" }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://blue-real-viper-357.mypinata.cloud/ipfs/bafkreihktrr2mhp6hj3ckloa5ywc746v75evjn3gr3rab3ufm22raly2zu",
+        "type": "image/jpg"
+      }
+    ]
+  }
+}

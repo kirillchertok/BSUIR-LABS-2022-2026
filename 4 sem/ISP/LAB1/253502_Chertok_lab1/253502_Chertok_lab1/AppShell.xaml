@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="_253502_Chertok_lab1.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:_253502_Chertok_lab1"
+    xmlns:views="clr-namespace:_253502_Chertok_lab1.views"
+    Title="_253502_Chertok_lab1"
+    FlyoutBehavior="Flyout">
+
+
+            <ShellContent
+                Title="Calculator"
+                ContentTemplate="{DataTemplate local:MainPage}"
+                Route="MainPage" 
+                />
+
+
+            <ShellContent
+                Title="ProgressBar" 
+                ContentTemplate="{DataTemplate views:ProgressBar}"
+                Route="ProgressBar" />
+
+            <ShellContent
+                Title="SQLitePage" 
+                ContentTemplate="{DataTemplate local:SQLitePage}"
+                Route="SQLitePage" />
+
+
+            <ShellContent
+                Title="ApiPage" 
+                ContentTemplate="{DataTemplate local:ApiPage}"
+                Route="ApiPage" />
+
+
+</Shell>

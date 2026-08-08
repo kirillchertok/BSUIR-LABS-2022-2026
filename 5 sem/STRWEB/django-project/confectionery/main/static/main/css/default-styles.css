@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Afacad+Flux:slnt,wght@4,100..1000&display=swap');
+
+.default-navigation{
+    width: 93%;
+    height: 70%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.icon{
+    width: 52px;
+    height: 52px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    margin-right: 20px;
+}
+.default-navigation a{
+    color: black;
+    text-decoration: none;
+    padding: 5px;
+    border-radius: 25px;
+    background-color: white;
+    transition: all 0.1s linear;
+}
+.default-navigation a:hover{
+    box-shadow: 0 0 5px 5px rgba(255, 255, 255, 0.7);
+    transform: translate(1%, 1%);
+}
+#company{
+    margin-bottom: 15px;
+}
+#account{
+    font-size: 1.3rem;
+    font-weight: 400;
+}
+@media (max-width: 400px) {
+    .default-navigation{
+        display: grid;
+        grid-template-columns: repeat(4, 70px);
+        gap: 1px;
+        font-size: 0.8rem !important;
+    }
+    .default-navigation a{
+        padding: 0px;
+        width: 70px;
+        height: 20px;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        overflow: hidden;
+        padding: 5px;
+    }
+    #account{
+        font-size: 0.8rem;
+    }
+}
+
+.history-list {
+    list-style: none;
+    padding: 0;
+}
+
+.history-list li {
+    position: relative;
+    padding-left: 20px;
+}
+
+.history-list li::before {
+    content: '\2713'; 
+    position: absolute;
+    left: 0;
+    color: green; 
+}
+
+#animation-scroll{
+    height: 400px;
+    position: relative !important;
+    font-size: 3rem;
+    overflow: hidden;
+}
+
+#animation-scroll img{
+    width: 100px;
+    height: 100px;
+}
+#center-name-scroll{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    white-space: nowrap;
+    z-index: 1;
+}
+.scroll-img{
+    display: grid;
+    grid-template-columns: repeat(6, auto);
+    grid-template-rows: repeat(4, auto);
+    gap: 0px;
+    width: 600px;
+    height: 100%;
+    position: absolute;
+    z-index: 2;
+}
+#right-img-scroll{
+    margin-left: calc(100% - 610px);
+}
+
+
+#slider{
+    width: 800px;
+    height: 500px;
+    position: relative;
+}
+.sliderPage{
+    height: 100%;
+    width: 100%;
+    z-index: 0;
+}
+#slider .sliderPage {
+    display: none;
+}
+#slider-text{
+    font-size: 1.5rem;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 1;
+}
+#pagination .pagination-btn {
+    cursor: pointer;
+    /* margin-left: 20px; */
+}
+#pagination > * {
+    border-radius: 15px;
+}
+#page-text{
+    position: absolute;
+    top: 20px;
+    font-size: 1.3rem;
+    left: calc(50% - 50px);
+    width: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.sliderPageBtn{
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    font-size: 2rem;
+    border: 2px solid white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+}
+#previousSliderPage{
+    left: 20px;
+}
+#nextSliderPage{
+    left: calc(100% - 70px);
+}
+#pagination{
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    width: 100px;
+    font-size: 1.5rem;
+    transform: translate(-50%, -150%);
+    z-index: 1;
+    background-color: white;
+    color: black;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}

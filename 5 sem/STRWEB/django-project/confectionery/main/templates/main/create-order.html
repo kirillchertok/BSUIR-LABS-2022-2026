@@ -1,0 +1,51 @@
+{% extends 'main/default-layout.html' %}
+
+{% block title %}
+    Создать заказ
+{% endblock %}
+
+{% block content %}
+<div class="accountHeader">
+    <p>Сделать заказ</p>
+    <h2>Сумма заказа: {{ full_price }} BYN</h2>
+</div>
+<form action="" method="post">
+    {% csrf_token %}
+    <div style="margin-bottom: 50px;" class="products">
+        {% for product in order %}
+        <div class="product=order">
+            <a href="{{ product.get_absolute_url }}"><span>Изделие: <strong>{{ product.name }}</strong></span></a>
+            <span>Цена: <strong>{{ product.price }} BYN {% if product.type.type == 'Торт' %} <span>(1шт.)</span> {% else %} <span>(1кг.)</span> {% endif %}</strong></span>
+            <span>Количество у вас в заказе: <strong>{{ product.amount }}</strong></span>
+            <div class="add-delete-product-from-order">
+                <button type="submit" name="action" value="delete-product {{ product.id }} {{ product.name }}">
+                    <i class="fa-solid fa-minus"></i>
+                </button>
+                <button type="submit" name="action" value="add-product {{ product.id }} {{ product.name }}">
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+                <button type="submit" name="action" value="delete-all-from-order {{ product.id }}">
+                    <u>Удалить из корзины</u>
+                </button>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</form>
+<form action="" method="post">
+    {% csrf_token %}
+        <div class="change-form-order">
+            {% for field in form %}
+                {{ field }}
+            {% endfor %}
+            <button
+                class="login-button"
+                id="create-order-btn"
+                type="submit"
+                >Сделать заказ</button>
+            {% for error in form.error %}
+                <p class="errors">{{ error }}</p>    
+            {% endfor %}     
+        </div>
+</form>
+{% endblock %}

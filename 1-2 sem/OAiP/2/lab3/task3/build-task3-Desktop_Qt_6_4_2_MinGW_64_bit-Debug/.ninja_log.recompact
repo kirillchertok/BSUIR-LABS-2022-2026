@@ -1,0 +1,13 @@
+# ninja log v5
+15	204	7012985314402699	task3_autogen/mocs_compilation.cpp	eb6adb6c1118919a
+15	204	7012985314402699	task3_autogen/timestamp	eb6adb6c1118919a
+15	204	7012985314402699	C:/253506/OAiP/2/lab3/task3/build-task3-Desktop_Qt_6_4_2_MinGW_64_bit-Debug/task3_autogen/timestamp	eb6adb6c1118919a
+15	204	7012985314402699	C:/253506/OAiP/2/lab3/task3/build-task3-Desktop_Qt_6_4_2_MinGW_64_bit-Debug/task3_autogen/mocs_compilation.cpp	eb6adb6c1118919a
+200	242	7011309263258159	CMakeFiles/task3.dir/iterator.cpp.obj	75e02254fb2af72b
+182	2198	7011356082002706	CMakeFiles/task3.dir/mainwindow.cpp.obj	eff5cedc5bc5f778
+770	3102	7011333820439558	CMakeFiles/task3.dir/main.cpp.obj	605d400c47ff683
+774	3081	7011333820237911	CMakeFiles/task3.dir/task3_autogen/mocs_compilation.cpp.obj	539f47bcc7fa014a
+167	429	7011351447722397	CMakeFiles/task3.dir/vector.cpp.obj	7933bf69dd17fd76
+2198	2374	7011356083733799	task3.exe	ff6ebeaaf567b105
+186	1844	7011356078479958	CMakeFiles/task3.dir/newdialog.cpp.obj	55455d178c2b8e90
+4	582	7012985311484870	build.ninja	565361c8afd66b31

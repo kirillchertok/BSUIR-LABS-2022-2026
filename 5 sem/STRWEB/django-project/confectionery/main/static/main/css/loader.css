@@ -1,0 +1,67 @@
+@keyframes loader-animation {
+    12.5% {
+        stroke-dasharray: calc(var(--len) * 0.14), var(--len);
+        stroke-dashoffset: calc(var(--len) * -0.11);
+    }
+    43.75% {
+        stroke-dasharray: calc(var(--len) * 0.35), var(--len);
+        stroke-dashoffset: calc(var(--len) * -0.35);
+    }
+    100% {
+        stroke-dasharray: calc(var(--len) * 0.01), var(--len);
+        stroke-dashoffset: calc(var(--len) * -0.99);
+    }
+}
+
+:root {
+    --len: 300px;
+  }
+  
+.loader-container{
+    position: absolute;
+    /* background-color: rgba(255, 255, 255, 0.7); */
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    display: none;
+    height: 99%;
+    width: calc(100% - 20px);
+    /* margin-top: 10px;
+    margin-left: 10px; */
+}
+  .loading {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      margin: auto;
+  }
+  
+  .loading svg {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      margin: auto;
+  }
+  
+  #infinity-outline {
+      fill: transparent;
+      stroke-width: 4;
+      stroke: url(#myGradient);
+      stroke-dasharray: calc(var(--len) * 0.01), var(--len);
+      stroke-dashoffset: 0;
+      animation: loader-animation 3s linear infinite;
+  }
+  
+  #infinity-bg {
+      fill: transparent;
+      stroke-width: 4;
+      stroke: #424242;
+      opacity: 0.2;
+  }
+  

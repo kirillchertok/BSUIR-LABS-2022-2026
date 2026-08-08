@@ -1,0 +1,21 @@
+{% extends 'main/default-layout.html' %}
+
+{% block title %}
+    Сладкие мечты
+{% endblock %}
+
+{% block content %}
+    <form id="subscriberForm">
+        <input type="text" id="operator" placeholder="Оператор" required>
+        <input type="text" id="phoneNumber" placeholder="Номер телефона" required>
+        <input type="number" id="calls" placeholder="Число звонков" required>
+        <input type="number" id="duration" placeholder="Общая продолжительность" required>
+        <button type="button" onclick="addSubscriber()">Добавить абонента</button>
+    </form>
+  
+    <div id="subscribersList"></div>
+    <div id="result"></div>
+
+    <h1>График функции ln(1-x)</h1>
+    <canvas id="lnChart"></canvas>
+{% endblock %}

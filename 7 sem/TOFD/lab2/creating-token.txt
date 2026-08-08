@@ -1,0 +1,9 @@
+spl-token create-token
+
+spl-token create-account <TOKEN_MINT>
+
+spl-token mint <TOKEN_MINT> n
+
+spl-token accounts
+
+spl-token transfer 24tVjgWS8UChGwPdP7sNGSs6Qkkfva1PgmfN6SZkzoTs100 8ck5BskRA8KLG6Nu7A5qpMQKChnVoW9ceZJFd99RKnPT--allow-unfunded-recipient --fund-recipient --url devnet

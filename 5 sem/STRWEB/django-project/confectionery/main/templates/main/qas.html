@@ -1,0 +1,21 @@
+{% extends 'main/default-layout.html' %}
+
+{% block title %}
+    Новости
+{% endblock %}
+
+{% block content %}
+    <section id="qas">
+        {% for qa in qas %}
+            <div class="qa">
+                <p><strong>{{ qa.question }}</strong></p>
+                <summary>{{ qa.quick_response }}</summary>
+                <details>
+                    <summary>Читать полностью</summary>
+                    <p>{{ qa.answer }}</p>
+                </details>
+                <!-- <a href="{{ qa.get_absolute_url }}">Читать полный ответ</a> -->
+            </div>
+        {% endfor %}
+    </section>
+{% endblock %}

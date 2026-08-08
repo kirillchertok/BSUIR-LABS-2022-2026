@@ -1,0 +1,15 @@
+# ninja log v5
+191	230	7023155851202635	CMakeFiles/untitled.dir/iterator.cpp.obj	6219a26571613808
+802	2851	7023297464155623	CMakeFiles/untitled.dir/untitled_autogen/mocs_compilation.cpp.obj	123682e33db8eb4c
+4	185	7023305846746964	untitled_autogen/timestamp	6b4e1bf5b580ae55
+4	185	7023305846746964	untitled_autogen/mocs_compilation.cpp	6b4e1bf5b580ae55
+791	1249	7023154192938204	CMakeFiles/untitled.dir/shared_ptr.cpp.obj	40ba6b4d5e1538a4
+3320	3493	7023297470532643	untitled.exe	ec5f36494354d8cd
+4	185	7023305846746964	C:/253506/OAiP/2/lab4/task2/build-untitled-Desktop_Qt_6_4_2_MinGW_64_bit-Debug/untitled_autogen/timestamp	6b4e1bf5b580ae55
+794	1201	7023154192446438	CMakeFiles/untitled.dir/unique_ptr.cpp.obj	6bb70d83e479fd78
+4	185	7023305846746964	C:/253506/OAiP/2/lab4/task2/build-untitled-Desktop_Qt_6_4_2_MinGW_64_bit-Debug/untitled_autogen/mocs_compilation.cpp	6b4e1bf5b580ae55
+806	3319	7023297468833536	CMakeFiles/untitled.dir/mainwindow.cpp.obj	9bbd6c998e3aa4c1
+262	914	7023286786218435	CMakeFiles/untitled.dir/string.cpp.obj	9ceb9f8d37381567
+809	3259	7023297468222603	CMakeFiles/untitled.dir/functions.cpp.obj	d4f3a9450869e2d6
+828	3061	7023297358234702	CMakeFiles/untitled.dir/main.cpp.obj	4b15c675ec75ed5e
+3	478	7023305860487838	build.ninja	dbb093163d145b75

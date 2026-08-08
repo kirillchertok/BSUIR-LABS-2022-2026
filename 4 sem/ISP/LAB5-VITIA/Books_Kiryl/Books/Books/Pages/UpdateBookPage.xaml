@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+              xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             x:Class="Books.Pages.UpdateBookPage"
+             xmlns:models="clr-namespace:Books.ViewModels"
+             xmlns:converters="clr-namespace:Books.ValueConverters"
+             xmlns:entities="clr-namespace:Books.Domain.Entities;assembly=Books.Domain"
+             x:DataType="models:UpdateBookViewModel"
+             Title="UpdateBookPage">
+
+    <ContentPage.Resources>
+        <converters:RateToColorValueConverter x:Key="IsNotNull"/>
+    </ContentPage.Resources>
+
+    <StackLayout Margin="10" Spacing="15">
+
+        <HorizontalStackLayout>
+            <Button Text="Pick a png image!" Command="{Binding PickImageCommand}"/>
+            <Label Text="Succesfully added" IsVisible="{Binding Image, Converter={StaticResource IsNotNull}}"/>
+        </HorizontalStackLayout>
+
+        <VerticalStackLayout>
+            <Label Text="Rating"/>
+            <Entry Text="{Binding BookToUpdate.Rating}" Placeholder="Name"/>
+        </VerticalStackLayout>
+
+        <VerticalStackLayout>
+            <Label Text="Title"/>
+            <Entry Text="{Binding BookToUpdate.Title}" Placeholder="Position"/>
+        </VerticalStackLayout>
+
+        <VerticalStackLayout>
+            <Label Text="Description"/>
+            <Entry Text="{Binding BookToUpdate.Description}" Placeholder="0"/>
+        </VerticalStackLayout>
+
+        <VerticalStackLayout>
+            <Label Text="Author"/>
+            <Entry Text="{Binding BookToUpdate.AuthorId}" Placeholder="0"/>
+        </VerticalStackLayout>
+
+        <Button Text="Save" Command="{Binding UpdateBookCommand}"/>
+    </StackLayout>
+</ContentPage>

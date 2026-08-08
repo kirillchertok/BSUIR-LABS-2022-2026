@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:models="clr-namespace:Chertok.ViewModels"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             xmlns:entities="clr-namespace:Chertok.Domain.Entities;assembly=Chertok.Domain"
+             xmlns:converters="clr-namespace:Chertok.ValueConverters"
+             x:DataType="models:HeroDetailViewModel"
+             x:Class="Chertok.Pages.HeroDetailPage"
+             Title="HeroDetail">
+    <ContentPage.Resources>
+        <converters:PositionToColorValueConverter x:Key="PositionToColor"/>
+        <converters:IdToImageSourceConverter x:Key="IdToImageSource"/>
+    </ContentPage.Resources>
+
+    <StackLayout Orientation="Vertical">
+        <Label Text="{Binding Ability.MaxDevelopment}" FontSize="16" />
+        <Label Text="{Binding Ability.ProcentDevelopment}" FontSize="14" />
+        <Label Text="{Binding Ability.AbilityInfo.Name}" FontSize="12" />
+        <Label Text="{Binding Ability.AbilityInfo.Rang}" FontSize="12" />
+        <Label Text="{Binding Ability.Id}" FontSize="12" />
+    </StackLayout>
+    
+</ContentPage>

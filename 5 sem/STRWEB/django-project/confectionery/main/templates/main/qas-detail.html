@@ -1,0 +1,12 @@
+{% extends 'main/default-layout.html' %}
+
+{% block title %}
+    Новости
+{% endblock %}
+
+{% block content %}
+    <section id="qa-detail">
+        <h2>{{ qa.question }}</h2>
+        <article>{{ qa.answer }}</article>
+    </section>
+{% endblock %}

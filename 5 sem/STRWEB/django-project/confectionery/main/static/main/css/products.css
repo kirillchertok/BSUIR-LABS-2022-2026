@@ -1,0 +1,127 @@
+.products{
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    grid-auto-rows: auto;
+    gap: 20px;
+    padding: 15px;
+    height: 230px;
+}
+
+.products{
+    --product-count: attr(data-count);
+    grid-template-rows: repeat(calc((var(--product-count) + 3) / 4), auto);
+}
+.product{
+    --posx: 50%;
+    --posy: 50%;
+    --rotateX: 0;
+    --rotateY: 0;
+    background-color: var(--default-background-color-2);
+    border-radius: 15px;
+    padding: 10px;
+    display: block;
+    position: absolute;
+    transform: 
+        perspective(100em)
+        translatez(0em)
+        rotateY(var(--rotateX)) 
+        rotateX(var(--rotateY));
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: var(--posx) var(--posy);
+    width: calc(100% - 20px);
+    height: calc(100% - 20px);
+}
+.product-wrapper{
+    position: relative;
+    min-height: 200px;
+}
+.controls{
+    display: none;
+}
+
+@keyframes reset-card{
+    to {
+      background-position: 50% 50%;
+      transform: 
+        rotateY(0) 
+        rotateX(0);
+    }
+  }
+
+.product-add-delete-form{
+    width: 30%;
+    margin-left: 35%;
+}
+.add-delete-product-from-order{
+    margin-top: 10px;
+}
+
+.add-delete-product-from-order button{
+    background-image: var(--default-background-color);
+    color: white;
+    font-weight: 500;
+    width: 25px;
+    height: 25px;
+    border: none;
+    border-radius: 50%;
+    position: relative;
+    transition: all 0.5s ease-out;
+    z-index: 1;
+}
+@media (max-width: 400px) {
+    .products{
+        grid-template-columns: repeat(1, 300px);
+    }
+}
+.add-delete-product-from-order button::before{
+    content: '';
+    position: absolute;
+    width: 110%;
+    height: 110%;
+    z-index: 0; 
+}
+.add-delete-product-from-order button:hover{
+    transform: translate(2%, 2%);   
+
+}
+.add-delete-product-from-order button i {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.changeProductPage{
+    width: 15%;
+    padding: 10px;
+    border: 2px solid white;
+    border-radius: 25px;
+    margin-left: 40%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.productPageBtn:hover{
+    cursor: pointer;
+}
+#productPages{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    border-radius: 25px;
+    color: black;
+    padding: 10px 0;
+    background-color: white;
+} 
+.productPage {
+    margin-left: 10px;
+    margin-right: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}

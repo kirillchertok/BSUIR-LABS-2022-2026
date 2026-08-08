@@ -1,0 +1,19 @@
+{% extends 'main/default-layout.html' %}
+
+{% block title %}
+    Виды продукции
+{% endblock %}
+
+{% block content %}
+    <section id="vacancies">
+        {% for vacancy in vacancies %}
+            <hr>
+            <div class="vacancy">
+                <p><strong>{{ vacancy.name }}</strong></p>
+                <p>{{ vacancy.salary }}BYN</p>
+                <p>{{ vacamcy.description }}</p>
+            </div>
+            <hr>
+        {% endfor %}
+    </section>
+{% endblock %}

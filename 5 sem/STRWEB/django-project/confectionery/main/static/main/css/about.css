@@ -1,0 +1,33 @@
+@keyframes rotation {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+#logo-about{
+    /* animation: rotation 1s linear infinite;
+    animation-delay: 5s; */
+    opacity: 0.2;
+    width: 200px;
+    height: 200px;
+    margin: 50px;
+}
+
+@media (max-width: 400px) {
+    #logo-about{
+        width: 150px;
+        height: 150px;
+    }
+}
+
+#video-about{
+    width: 500px;
+}
+@media (max-width: 400px) {
+    #video-about{
+        width: 200px;
+    }
+}

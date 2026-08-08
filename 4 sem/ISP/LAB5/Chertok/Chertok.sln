@@ -1,0 +1,51 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34607.119
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Chertok", "Chertok\Chertok.csproj", "{C66B6EB4-B549-468D-97AE-C9D2FC949D23}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Chertok.Domain", "Chertok.Domain\Chertok.Domain.csproj", "{DADDAE3C-B790-4C37-B658-2CA7CC89FC5F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Chertok.Application", "Chertok.Application\Chertok.Application.csproj", "{3FBC661E-71CB-491A-AB3D-09ABC4DF428D}"
+	ProjectSection(ProjectDependencies) = postProject
+		{DADDAE3C-B790-4C37-B658-2CA7CC89FC5F} = {DADDAE3C-B790-4C37-B658-2CA7CC89FC5F}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Chertok.Persistence", "Chertok.Persistence\Chertok.Persistence.csproj", "{89039DB1-31B3-4C5C-BBB2-1A6D5B324033}"
+	ProjectSection(ProjectDependencies) = postProject
+		{DADDAE3C-B790-4C37-B658-2CA7CC89FC5F} = {DADDAE3C-B790-4C37-B658-2CA7CC89FC5F}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C66B6EB4-B549-468D-97AE-C9D2FC949D23}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C66B6EB4-B549-468D-97AE-C9D2FC949D23}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C66B6EB4-B549-468D-97AE-C9D2FC949D23}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{C66B6EB4-B549-468D-97AE-C9D2FC949D23}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C66B6EB4-B549-468D-97AE-C9D2FC949D23}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C66B6EB4-B549-468D-97AE-C9D2FC949D23}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{DADDAE3C-B790-4C37-B658-2CA7CC89FC5F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DADDAE3C-B790-4C37-B658-2CA7CC89FC5F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DADDAE3C-B790-4C37-B658-2CA7CC89FC5F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DADDAE3C-B790-4C37-B658-2CA7CC89FC5F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3FBC661E-71CB-491A-AB3D-09ABC4DF428D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3FBC661E-71CB-491A-AB3D-09ABC4DF428D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3FBC661E-71CB-491A-AB3D-09ABC4DF428D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3FBC661E-71CB-491A-AB3D-09ABC4DF428D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{89039DB1-31B3-4C5C-BBB2-1A6D5B324033}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{89039DB1-31B3-4C5C-BBB2-1A6D5B324033}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{89039DB1-31B3-4C5C-BBB2-1A6D5B324033}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{89039DB1-31B3-4C5C-BBB2-1A6D5B324033}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {86E26F0B-85C9-4219-97CE-876CE02DE491}
+	EndGlobalSection
+EndGlobal

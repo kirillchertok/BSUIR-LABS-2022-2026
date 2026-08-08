@@ -1,0 +1,43 @@
+#vacancies {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.vacancy {
+    background: var(--default-background-color);
+    padding: 20px;
+    margin: 10px 0;
+    border-radius: 10px;
+    overflow: hidden; /* Чтобы внутри блоков текст не вылезал за границы */
+}
+
+.vacancy p {
+    margin: 0 0 10px;
+    font-size: 16px;
+}
+
+.vacancy strong {
+    font-size: 18px;
+}
+
+.vacancy p:nth-child(1) {
+    float: left;
+}
+
+.vacancy p:nth-child(2) {
+    float: right;
+    font-weight: bold;
+}
+
+.vacancy p:nth-child(3) {
+    clear: both;
+    margin-top: 20px;
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background: var(--default-background-color-2);
+    margin: 20px 0;
+}

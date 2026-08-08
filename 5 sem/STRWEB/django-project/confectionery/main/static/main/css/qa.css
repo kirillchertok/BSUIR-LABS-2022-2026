@@ -1,0 +1,11 @@
+.qa{
+    margin-bottom: 50px;
+    user-select: none;
+}
+.qa details{
+    transition: all 0.5s ease-in;
+    cursor: pointer;
+}
+.qa details:hover{
+    transform: translate(10%, 10%);
+}

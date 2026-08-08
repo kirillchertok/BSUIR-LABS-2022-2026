@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Books.Pages.AddBookPage"
+             xmlns:models="clr-namespace:Books.ViewModels"
+             xmlns:converters="clr-namespace:Books.ValueConverters"
+             xmlns:entities="clr-namespace:Books.Domain.Entities;assembly=Books.Domain"
+             x:DataType="models:AddBookViewModel"
+             Title="AddBookPage">
+    
+    <ContentPage.Resources>
+        <converters:RateToColorValueConverter x:Key="IsNotNull"/>
+    </ContentPage.Resources>
+    
+    <StackLayout Margin="10" Spacing="15">
+        <HorizontalStackLayout>
+            <Button Text="Pick a png image!" Command="{Binding PickImageCommand}"/>
+            <Label Text="Succesfully added" IsVisible="{Binding Image, Converter={StaticResource IsNotNull}}"/>
+        </HorizontalStackLayout>
+        
+        <VerticalStackLayout>
+            <Label Text="Title"/>
+            <Entry Text="{Binding BookToAdd.Title}" Placeholder="Title"/>
+        </VerticalStackLayout>
+
+        <VerticalStackLayout>
+            <Label Text="Description"/>
+            <Entry Text="{Binding BookToAdd.Description}" Placeholder="Description"/>
+        </VerticalStackLayout>
+
+        <VerticalStackLayout>
+            <Label Text="Date Published" />
+            <DatePicker Date="{Binding BookToAdd.DatePublished}" />
+        </VerticalStackLayout>
+
+        <VerticalStackLayout>
+            <Label Text="Author Id"/>
+            <Entry Text="{Binding BookToAdd.AuthorId}" Placeholder="Author Id"/>
+        </VerticalStackLayout>
+
+        <VerticalStackLayout>
+            <Label Text="Rating"/>
+            <Entry Text="{Binding BookToAdd.Rating}" Placeholder="Rating"/>
+        </VerticalStackLayout>
+
+        <Button Text="Save" Command="{Binding AddBookCommand}"/>
+    </StackLayout>
+    
+</ContentPage>

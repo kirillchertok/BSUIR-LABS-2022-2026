@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:models="clr-namespace:Chertok.ViewModels"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             xmlns:entities="clr-namespace:Chertok.Domain.Entities;assembly=Chertok.Domain"
+             xmlns:converters="clr-namespace:Chertok.ValueConverters"
+             x:DataType="models:AddAbilityViewModel"
+             x:Class="Chertok.Pages.AddAbilityPage"
+             Title="AddAbilityPage">
+    <ContentPage.Resources>
+        <converters:IsNotNullConverter x:Key="IsNotNull"/>
+    </ContentPage.Resources>
+
+    <StackLayout Margin="10" Spacing="15">
+
+        <VerticalStackLayout>
+            <Label Text="MaxDevelopment"/>
+            <Entry Text="{Binding AbilityToAdd.MaxDevelopment}" Placeholder="MaxDevelopment"/>
+        </VerticalStackLayout>
+
+        <VerticalStackLayout>
+            <Label Text="ProcentDevelopment"/>
+            <Entry Text="{Binding AbilityToAdd.ProcentDevelopment}" Placeholder="ProcentDevelopment"/>
+        </VerticalStackLayout>
+
+        <VerticalStackLayout>
+            <Label Text="Hero Id"/>
+            <Entry Text="{Binding AbilityToAdd.HeroId}" Placeholder="Hero Id"/>
+        </VerticalStackLayout>
+
+        <VerticalStackLayout>
+            <Label Text="Name"/>
+            <Entry Text="{Binding AbilityToAdd.AbilityInfo.Name}" Placeholder="Name"/>
+        </VerticalStackLayout>
+
+        <VerticalStackLayout>
+            <Label Text="Rang"/>
+            <Entry Text="{Binding AbilityToAdd.AbilityInfo.Rang}" Placeholder="Rang"/>
+        </VerticalStackLayout>
+
+        <Button Text="Save" Command="{Binding AddAbilityCommand}"/>
+    </StackLayout>
+</ContentPage>

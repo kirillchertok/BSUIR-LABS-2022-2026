@@ -1,0 +1,19 @@
+# ninja log v5
+11	182	7061267433043556	task2_autogen/timestamp	6eabf1b7216249de
+864	3322	7061120027467637	CMakeFiles/task2.dir/task2_autogen/mocs_compilation.cpp.obj	445c2aef7895da15
+11	182	7061267433043556	task2_autogen/mocs_compilation.cpp	6eabf1b7216249de
+11	182	7061267433043556	C:/253506/OAiP/2/lab7/task2/build-task2-Desktop_Qt_6_4_2_MinGW_64_bit-Debug/task2_autogen/timestamp	6eabf1b7216249de
+11	182	7061267433043556	C:/253506/OAiP/2/lab7/task2/build-task2-Desktop_Qt_6_4_2_MinGW_64_bit-Debug/task2_autogen/mocs_compilation.cpp	6eabf1b7216249de
+170	486	7060613973858936	CMakeFiles/task2.dir/iterator.cpp.obj	fa882c7ec9219509
+172	486	7060613973866854	CMakeFiles/task2.dir/nodemap.cpp.obj	e44b6caa8b986d64
+859	3365	7061120027894986	CMakeFiles/task2.dir/main.cpp.obj	34621bbf455e56e8
+195	1950	7061267450703601	CMakeFiles/task2.dir/mainwindow.cpp.obj	e3eb76857cef5654
+167	494	7060598657978307	CMakeFiles/task2.dir/map.cpp.obj	9aff4fe4c316a377
+1950	2111	7061267452303569	task2.exe	890e049bf7789378
+3	458	7061297690636891	build.ninja	f6be5823d545f940
+4	169	7061298526971122	task2_autogen/timestamp	6eabf1b7216249de
+4	169	7061298526971122	task2_autogen/mocs_compilation.cpp	6eabf1b7216249de
+4	169	7061298526971122	C:/253506/OAiP/2/lab7/task2/build-task2-Desktop_Qt_6_4_2_MinGW_64_bit-Debug/task2_autogen/timestamp	6eabf1b7216249de
+4	169	7061298526971122	C:/253506/OAiP/2/lab7/task2/build-task2-Desktop_Qt_6_4_2_MinGW_64_bit-Debug/task2_autogen/mocs_compilation.cpp	6eabf1b7216249de
+177	1934	7061298544611180	CMakeFiles/task2.dir/mainwindow.cpp.obj	e3eb76857cef5654
+1935	2098	7061298546231132	task2.exe	890e049bf7789378

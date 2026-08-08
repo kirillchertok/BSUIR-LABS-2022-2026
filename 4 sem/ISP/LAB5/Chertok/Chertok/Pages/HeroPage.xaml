@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:models="clr-namespace:Chertok.ViewModels"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             xmlns:entities="clr-namespace:Chertok.Domain.Entities;assembly=Chertok.Domain"
+             xmlns:converters="clr-namespace:Chertok.ValueConverters"
+             x:DataType="models:HeroViewmodel"
+             x:Class="Chertok.Pages.HeroPage"
+             Title="Heroes">
+    <ContentPage.Behaviors>
+        <toolkit:EventToCommandBehavior EventName="Loaded" Command="{Binding UpdateHeroListCommand}"/>
+        <toolkit:EventToCommandBehavior EventName="Loaded" Command="{Binding UpdateAbilitiesListCommand}"/>
+    </ContentPage.Behaviors>
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="Add Hero" Command="{Binding AddHeroCommand}"/>
+        <ToolbarItem Text="Add Ability" Command="{Binding AddAbilityCommand}"/>
+        <ToolbarItem Text="Update Hero" Command="{Binding UpdateHeroCommand}"/>
+    </ContentPage.ToolbarItems>
+
+    <ContentPage.Resources>
+        <converters:PositionToColorValueConverter x:Key="PositionToColor"/>
+        <converters:IdToImageSourceConverter x:Key="IdToImageSource"/>
+    </ContentPage.Resources>
+
+    <ScrollView>
+        <VerticalStackLayout>
+            <Picker
+                ItemsSource="{Binding Heroes}"
+                ItemDisplayBinding="{Binding Name}"
+                SelectedItem="{Binding SelectedHero}">
+                <Picker.Behaviors>
+                    <toolkit:EventToCommandBehavior EventName="SelectedIndexChanged" Command="{Binding UpdateAbilitiesListCommand}"/>
+                </Picker.Behaviors>
+            </Picker>
+
+            <Frame IsVisible="{Binding SelectedHero.Name}">
+                <VerticalStackLayout>
+                    <HorizontalStackLayout Spacing="5">
+                        <Image
+                        Aspect="AspectFill"
+                        HeightRequest="70"
+                        WidthRequest="70"
+                        Source="{Binding SelectedHero.Id, Converter={StaticResource IdToImageSource}}"></Image>
+                    </HorizontalStackLayout>
+                    <HorizontalStackLayout Spacing="5">
+                        <Label Text="Id"/>
+                        <Label Text="{Binding SelectedHero.Id}"/>
+                    </HorizontalStackLayout>
+                    <HorizontalStackLayout Spacing="5">
+                        <Label Text="FirstName:"/>
+                        <Label Text="{Binding SelectedHero.Name}"/>
+                    </HorizontalStackLayout>
+                    <HorizontalStackLayout Spacing="5">
+                        <Label Text="DateOfBitrh:"/>
+                        <Label Text="{Binding SelectedHero.DateOfBirth}"/>
+                    </HorizontalStackLayout>
+                </VerticalStackLayout>
+                
+            </Frame>
+
+            <CollectionView ItemsSource="{Binding Abilities}" IsVisible="{Binding SelectedHero}">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="entities:Ability">
+
+                        <Frame Margin="5" Padding="5" BorderColor="{Binding ProcentDevelopment, Converter={StaticResource PositionToColor}}">
+
+                            <Frame.GestureRecognizers>
+                                <TapGestureRecognizer 
+                            Command="{Binding Source={RelativeSource AncestorType={x:Type models:HeroViewmodel}},
+                            Path=ShowDetailsCommand}" 
+                            CommandParameter="{Binding}"
+                            />
+                            </Frame.GestureRecognizers>
+
+                            <StackLayout Orientation="Vertical">
+                                    <Label Text="{Binding ProcentDevelopment}" FontSize="14" />
+                                    <Label Text="{Binding AbilityInfo.Name}" FontSize="12" />
+                                    <Label Text="{Binding AbilityInfo.Rang}" FontSize="12" />
+                                </StackLayout>
+
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

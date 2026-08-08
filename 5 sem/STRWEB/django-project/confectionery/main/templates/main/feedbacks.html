@@ -1,0 +1,34 @@
+{% extends 'main/default-layout.html' %}
+
+{% block title %}
+    О компании
+{% endblock %}
+
+{% block content %}
+    {% if form is None %}
+        <section id="feedbacks-page">
+            <div id="feedbacks">
+                {% for feedback in feedbacks %}
+                    <div class="feedback">
+                        <p>{{ feedback.user.name }}</p>
+                        <p><strong>{{ feedback.rate }}/5</strong></p>
+                        <p>{{ feedback.text }}</p>
+                    </div>
+                {% endfor %}
+            </div>
+            <form method="post">
+                {% csrf_token %}
+                <button type="submit" name="action" value="add-feedback">Добавить отзыв</button>
+            </form>
+        </section>
+    {% else %}
+        <section id="add-feedback">
+            <h1>Оставьте отзыв</h1>
+            <form method="post">
+                {% csrf_token %}
+                {{ form.as_p }}
+                <button type="submit">Отправить</button>
+            </form>
+        </section>
+    {% endif %}
+{% endblock %}

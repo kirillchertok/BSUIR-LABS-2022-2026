@@ -1,0 +1,264 @@
+[BITS 16]
+ORG 0x7E00
+
+start:
+    ; Загрузка GDT
+    cli
+    lgdt [gdt_descriptor]
+
+    ; Переход в защищенный режим
+    mov eax, cr0
+    or al, 1
+    mov cr0, eax
+    jmp CODE_SEG:protected_mode
+
+[BITS 32]
+protected_mode:
+    ; Настройка сегментных регистров для защищенного режима
+    mov ax, DATA_SEG
+    mov ds, ax
+    mov es, ax
+    mov fs, ax
+    mov gs, ax
+    mov ss, ax
+
+    ; Очистка экрана
+    mov edi, 0xB8000
+    mov ecx, 80*25
+    mov ax, 0x0720  ; Пробел с атрибутом (черный фон, светло-серый текст)
+    rep stosw
+
+    mov esi, start_message
+    mov edi, 0xB8000
+    call print_string
+
+    call next_str
+    
+    mov esi, protected_message
+    call print_string
+
+    mov dword [task1_esp], task1_stack_end
+    mov dword [task2_esp], task2_stack_end
+    mov dword [task3_esp], task3_stack_end
+    mov byte [task1_pos], 0
+    mov byte [task2_pos], 0
+    mov byte [task3_pos], 0
+    call run_tasks
+
+    mov esi, real_mode_message
+    mov edi, 0xB8C80
+    mov ah, 0x07
+    call print_string
+
+    ; Возврат в реальный режим
+    mov eax, cr0
+    and eax, 0xFFFFFFFE
+    mov cr0, eax
+    jmp 0x0000:real_mode_return  ; Дальний прыжок для сброса кэша
+
+[BITS 16]
+real_mode_return:
+    ; Установка сегментных регистров
+    xor ax, ax
+    mov ds, ax
+    mov es, ax
+    mov fs, ax
+    mov gs, ax
+    mov ss, ax
+    mov sp, 0x7C00
+
+    ; Включение прерываний
+    sti
+
+    ; Инициализация видеорежима
+    mov ah, 0x00
+    mov al, 0x03  ; Текстовый режим 80x25
+    int 0x10
+
+    ; Вывод сообщения в реальном режиме
+    mov si, real_mode_message
+    call print_string_rm
+
+    jmp $
+
+; Функция вывода строки в реальном режиме
+print_string_rm:
+    mov ah, 0x0E
+    mov bx, 0x0007  ; Страница 0, цвет светло-серый на черном
+.loop:
+    lodsb
+    test al, al
+    jz .done
+    int 0x10
+    jmp .loop
+.done:
+    ret
+
+; Функция вывода строки в защищенном режиме
+[BITS 32]
+print_string:
+    pushad
+.loop:
+    lodsb
+    test al, al      ; Проверка на конец строки
+    jz .done        ; Если конец строки, выходим из цикла
+    mov [edi], al
+    inc edi
+    mov [edi], ah  ; Атрибут цвета текста
+    inc edi
+    jmp .loop
+.done:
+    popad
+    ret
+
+;Функция перехода на следующую строку
+next_str:
+    push eax
+    mov eax, edi         ; Сохраняем текущий указатель
+    sub eax, 0xB8000     ; Вычисляем смещение от начала видеопамяти
+    mov ebx, 160         ; 80 символов * 2 байта на символ
+    xor edx, edx         ; Обнуляем edx для деления
+    div ebx              ; Делим смещение на длину строки, результат - количество строк
+    inc eax              ; Переходим на следующую строку
+    mul ebx              ; Умножаем обратно, чтобы получить смещение следующей строки
+    add eax, 0xB8000     ; Возвращаем в адресное пространство видеопамяти
+    mov edi, eax         ; Устанавливаем новое значение для edi
+    pop eax
+    ret
+
+; Функция запуска задач
+run_tasks:
+    pushad
+    mov ecx, 18  ; Количество итераций
+
+.task_loop:
+    pushad
+    ; Выполнение задачи 1
+    mov esp, [task1_esp]
+    call task1
+    mov [task1_esp], esp
+
+    ; Выполнение задачи 2
+    mov esp, [task2_esp]
+    call task2
+    mov [task2_esp], esp
+
+    ; Выполнение задачи 3
+    mov esp, [task3_esp]
+    call task3
+    mov [task3_esp], esp
+
+    call small_delay
+    popad
+    dec ecx
+    jnz .task_loop
+    popad
+
+    ret
+
+small_delay:
+    mov ecx, 25000000
+.delay_loop:
+    loop .delay_loop
+    ret
+
+; Задача 1
+task1:
+    mov esi, task1_msg
+    movzx eax, byte [task1_pos]
+    cmp eax, 18
+    jae .done
+    add esi, eax
+    mov edi, 0xB8320 
+    imul eax, 160
+    add edi, eax
+    lodsb
+    mov [edi], al
+    inc byte [task1_pos]
+.done:
+    ret
+
+; Задача 2
+task2:
+    mov esi, task2_msg
+    movzx eax, byte [task2_pos]
+    cmp eax, 18
+    jae .done
+    add esi, eax
+    mov edi, 0xB8324
+    imul eax, 160
+    add edi, eax 
+    lodsb
+    mov [edi], al
+    inc byte [task2_pos]
+.done:
+    ret
+
+; Задача 3
+task3:
+    mov esi, task3_msg
+    movzx eax, byte [task3_pos]
+    cmp eax, 18
+    jae .done
+    add esi, eax
+    mov edi, 0xB8328
+    imul eax, 160
+    add edi, eax      
+    lodsb
+    mov [edi], al
+    inc byte [task3_pos]
+.done:
+    ret
+
+
+; Данные
+gdt_start:
+    dq 0x0000000000000000 ; Null descriptor
+gdt_code:
+    dw 0xFFFF              ; Limit (0-15)
+    dw 0x0000              ; Base (0-15)
+    db 0x00                ; Base (16-23)
+    db 10011010b           ; Access byte
+    db 11001111b           ; Flags and Limit (16-19)
+    db 0x00                ; Base (24-31)
+gdt_data:
+    dw 0xFFFF
+    dw 0x0000
+    db 0x00
+    db 10010010b
+    db 11001111b
+    db 0x00
+gdt_end:
+
+gdt_descriptor:
+    dw gdt_end - gdt_start - 1  ; Size
+    dd gdt_start                ; Address
+
+CODE_SEG equ gdt_code - gdt_start
+DATA_SEG equ gdt_data - gdt_start
+
+
+start_message: db "Program started!", 0
+protected_message: db "Hello from Protected Mode!", 0
+real_mode_message: db "Back to Real Mode!", 0
+
+task1_msg: db "Hello from Task 1!", 0
+task2_msg: db "Hello from Task 2!", 0
+task3_msg: db "Hello from Task 3!", 0
+
+task1_esp: dd 0
+task2_esp: dd 0
+task3_esp: dd 0
+
+task1_pos: db 0
+task2_pos: db 0
+task3_pos: db 0
+
+; Стеки для задач
+section .bss
+    resb 8192
+task1_stack_end:
+    resb 8192
+task2_stack_end:
+    resb 8192
+task3_stack_end:

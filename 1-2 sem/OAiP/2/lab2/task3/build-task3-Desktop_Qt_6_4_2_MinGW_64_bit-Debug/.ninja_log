@@ -1,0 +1,19 @@
+# ninja log v5
+188	1558	7003534617493323	CMakeFiles/task3.dir/add_change.cpp.obj	b67767a6d1f0b141
+8	177	7003534603687339	task3_autogen/timestamp	7442bee0832e54cc
+8	177	7003534603687339	task3_autogen/mocs_compilation.cpp	7442bee0832e54cc
+8	177	7003534603687339	C:/253506/OAiP/2/lab2/task3/build-task3-Desktop_Qt_6_4_2_MinGW_64_bit-Debug/task3_autogen/timestamp	7442bee0832e54cc
+8	177	7003534603687339	C:/253506/OAiP/2/lab2/task3/build-task3-Desktop_Qt_6_4_2_MinGW_64_bit-Debug/task3_autogen/mocs_compilation.cpp	7442bee0832e54cc
+553	2138	7002607533904907	CMakeFiles/task3.dir/task3_autogen/mocs_compilation.cpp.obj	3cab86e3564d6ab1
+550	2060	7002607533122919	CMakeFiles/task3.dir/main.cpp.obj	41785627d8cbecf6
+185	1887	7003534620782318	CMakeFiles/task3.dir/mainwindow.cpp.obj	141b711cfc496e3a
+1888	2057	7003534622446751	task3.exe	2362c400e565e38f
+618	805	7002513902783945	CMakeFiles/task3.dir/stack.cpp.obj	2e579ce006294cde
+168	986	7002568454984664	CMakeFiles/task3.dir/expression.cpp.obj	fde69c573cf3d0c1
+8	178	7003534738271563	task3_autogen/timestamp	7442bee0832e54cc
+8	178	7003534738271563	task3_autogen/mocs_compilation.cpp	7442bee0832e54cc
+8	178	7003534738271563	C:/253506/OAiP/2/lab2/task3/build-task3-Desktop_Qt_6_4_2_MinGW_64_bit-Debug/task3_autogen/timestamp	7442bee0832e54cc
+8	178	7003534738271563	C:/253506/OAiP/2/lab2/task3/build-task3-Desktop_Qt_6_4_2_MinGW_64_bit-Debug/task3_autogen/mocs_compilation.cpp	7442bee0832e54cc
+189	1648	7003534752975120	CMakeFiles/task3.dir/add_change.cpp.obj	b67767a6d1f0b141
+186	2001	7003534756493346	CMakeFiles/task3.dir/mainwindow.cpp.obj	141b711cfc496e3a
+2001	2178	7003534758237546	task3.exe	2362c400e565e38f

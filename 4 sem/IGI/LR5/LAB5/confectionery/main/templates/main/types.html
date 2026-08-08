@@ -1,0 +1,32 @@
+{% extends 'main/default-layout.html' %}
+
+{% block title %}
+    Виды продукции
+{% endblock %}
+
+{% block content %}
+    <div class="mainTypesField">
+        <div class="accountHeader">
+            <p>Виды продукции</p>
+        </div>
+        {% if form is None %}
+            <div class="types">
+                {% for type in types_data %}
+                <div class="typeInf">
+                    <img src="{{ type.type.image }}" alt="type-image">
+                    <a class="primeri" href="{{ type.type.get_absolute_url }}"><strong>{{ type.type.type }}</strong></a>
+                    {% for product in type.type_products %}
+                        <div class="type-products">
+                            <span><strong>{{ product.name }}</strong></span>
+                        </div>
+                    {% endfor %}
+                </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            <div>
+                hi2
+            </div>
+        {% endif %}
+    </div>
+{% endblock %}

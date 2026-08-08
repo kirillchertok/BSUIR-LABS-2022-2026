@@ -1,0 +1,1 @@
+function _0x0d30(){return 771;}if(false){console.log("\u041d\u0438\u043a\u043e\u0433\u0434\u0430 \u043d\u0435 \u0437\u0430\u043f\u0443\u0441\u043a\u0430\u0435\u0442\u0441\u044f");}function _0xb398(_0x4a34){return `\u041f\u0440\u0438\u0432\u0435\u0442,${_0x4a34}!`;}const _0xec56="\u041a\u0438\u0440\u0438\u043b\u043b";console.log(_0xb398(_0xec56));

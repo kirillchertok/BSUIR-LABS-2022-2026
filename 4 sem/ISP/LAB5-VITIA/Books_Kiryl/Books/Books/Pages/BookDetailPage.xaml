@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Books.Pages.BookDetailPage"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             xmlns:converters="clr-namespace:Books.ValueConverters"
+             xmlns:models="clr-namespace:Books.ViewModels"
+             xmlns:entities="clr-namespace:Books.Domain.Entities;assembly=Books.Domain"
+             x:DataType="models:BookDetailViewModel"
+             Title="BookDetailPage">
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="Update Book" Command="{Binding UpdateBookCommand}"/>
+        <ToolbarItem Text="Delete Book" Command="{Binding DeleteBookCommand}"/>
+    </ContentPage.ToolbarItems>
+
+    <ContentPage.Resources>
+        <converters:RateToColorValueConverter x:Key="IsNotNull"/>
+        <converters:IdToImageSourceConverter x:Key="IdToImageSource"/>
+    </ContentPage.Resources>
+
+    <VerticalStackLayout Margin="10" Spacing="15">
+        <Image
+             Source="{Binding Book.Id, Converter={StaticResource IdToImageSource}}"
+             HeightRequest="200"
+             HorizontalOptions="Center">
+        </Image>
+        <Frame HorizontalOptions="Center" BackgroundColor="LightBlue">
+            <VerticalStackLayout>
+                <HorizontalStackLayout Spacing="10" HorizontalOptions="Center">
+                    <Label Text="Book Description:"/>
+                    <Label Text="{Binding Book.Description}"/>
+                </HorizontalStackLayout>
+
+                <HorizontalStackLayout Spacing="10" HorizontalOptions="Center">
+                    <Label Text="Book DatePublished:"/>
+                    <Label Text="{Binding Book.DatePublished}"/>
+                </HorizontalStackLayout>
+
+                <HorizontalStackLayout Spacing="10" HorizontalOptions="Center">
+                    <Label Text="Book Rating"/>
+                    <Label Text="{Binding Book.Rating}"/>
+                </HorizontalStackLayout>
+
+                <HorizontalStackLayout Spacing="10" HorizontalOptions="Center">
+                    <Label Text="Book id"/>
+                    <Label Text="{Binding Book.Id}"/>
+                </HorizontalStackLayout>
+            </VerticalStackLayout>
+        </Frame>
+    </VerticalStackLayout>
+</ContentPage>

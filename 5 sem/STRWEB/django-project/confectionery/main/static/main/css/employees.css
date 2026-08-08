@@ -1,0 +1,59 @@
+#employees{
+    position: relative;
+}
+#selected-employee-head{
+    display: none;
+    width: 100%;
+}
+#employees-pagination{
+    border: 2px solid white;
+    width: 200px;
+    height: 25px;
+    margin-left: calc(50% - 110px);
+    margin-bottom: 30px;
+    padding: 10px;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+#addEmployeeBtn{
+    
+}
+
+#filter{
+    border: 2px solid white;
+    padding: 10px;
+    border-radius: 25px;
+}
+#functions-btns{
+    margin: 10px;
+}
+#employeesHead tr th{
+    cursor: pointer;
+}
+#addEmployeeForm{
+    display: none;
+}
+#employeePages{
+    width: calc(70% - 20px);
+    background: white;
+    color: black;
+    padding: 5px 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    border-radius: 25px;
+}
+.employeePageBtn:hover{
+    cursor: pointer;
+}
+#add-employee-form{
+    display: none;
+}
+#add-employee-error{
+    background-color: white;
+}

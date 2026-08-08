@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="Books.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Books"
+    xmlns:pages="clr-namespace:Books.Pages"
+    Shell.FlyoutBehavior="Flyout"
+    FlyoutHeaderBehavior="Fixed" 
+    FlyoutVerticalScrollMode="Auto"
+    Title="Books">
+
+    <FlyoutItem Title="HomePage" Icon="home.svg">
+        <ShellContent
+      Title="HomePage"
+      ContentTemplate="{DataTemplate local:MainPage}"
+      Route="Home" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="AuthorPage" Icon="home.png">
+        <ShellContent
+   Title="AuthorList"
+   ContentTemplate="{DataTemplate pages:AuthorPage}"
+   Route="Author" />
+    </FlyoutItem>
+
+
+</Shell>

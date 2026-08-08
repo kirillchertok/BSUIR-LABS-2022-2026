@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Books.Pages.AddAuthorPage"
+             xmlns:models="clr-namespace:Books.ViewModels"
+             xmlns:converters="clr-namespace:Books.ValueConverters"
+             xmlns:entities="clr-namespace:Books.Domain.Entities;assembly=Books.Domain"
+             x:DataType="models:AddAuthorViewModel"
+             Title="AddAuthorPage">
+    
+    <StackLayout Margin="10" Spacing="15">
+        <VerticalStackLayout>
+            <Label Text="First Name"/>
+            <Entry Text="{Binding AuthorToAdd.FirstName}" Placeholder="First Name"/>
+        </VerticalStackLayout>
+
+        <VerticalStackLayout>
+            <Label Text="Last Name"/>
+            <Entry Text="{Binding AuthorToAdd.LastName}" Placeholder="Last Nam"/>
+        </VerticalStackLayout>
+
+        <VerticalStackLayout>
+            <Label Text="Age"/>
+            <Entry Text="{Binding AuthorToAdd.Age}" Placeholder="0"/>
+        </VerticalStackLayout>
+
+        <VerticalStackLayout>
+            <Label Text="Date Of Birth" />
+            <DatePicker Date="{Binding AuthorToAdd.DateOfBirth}" />
+        </VerticalStackLayout>
+
+        <Button Text="Save" Command="{Binding AddAuthorCommand}"/>
+    </StackLayout>
+    
+</ContentPage>

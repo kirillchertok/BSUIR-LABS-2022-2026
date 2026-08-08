@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34024.191
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "253502_Chertok_lab6", "253502_Chertok_lab6\253502_Chertok_lab6.csproj", "{08220AA9-C83D-47D0-B235-ADF89A25C189}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lib", "Lib\Lib.csproj", "{CA14E277-F8D4-4A14-9FDF-D83ABEB99958}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{08220AA9-C83D-47D0-B235-ADF89A25C189}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{08220AA9-C83D-47D0-B235-ADF89A25C189}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{08220AA9-C83D-47D0-B235-ADF89A25C189}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{08220AA9-C83D-47D0-B235-ADF89A25C189}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CA14E277-F8D4-4A14-9FDF-D83ABEB99958}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA14E277-F8D4-4A14-9FDF-D83ABEB99958}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA14E277-F8D4-4A14-9FDF-D83ABEB99958}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA14E277-F8D4-4A14-9FDF-D83ABEB99958}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {814FC81A-C845-4E3D-A147-6135B8BF5A32}
+	EndGlobalSection
+EndGlobal

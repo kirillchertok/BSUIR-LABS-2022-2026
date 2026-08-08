@@ -1,0 +1,19 @@
+{% extends 'main/default-layout.html' %}
+
+{% block title %}
+    Новости
+{% endblock %}
+
+{% block content %}
+    <article id="news">
+        <h2>Новости</h2>
+        {% for new in news %}
+            <img src="{{ new.img.url }}" width="150px" height="150px">
+            <p></p>
+            <p>{{ new.title }}</p>
+            <p id="news-summary">{{ new.summary }}</p>
+            <a href="{{ new.get_absolute_url }}">Читать далее</a>
+            <hr style="color: red; background-color: red;">
+        {% endfor %}
+    </article>
+{% endblock %}

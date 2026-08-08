@@ -1,0 +1,16 @@
+//solana config get
+solana config set --url localhost
+//solana config set --url devnet
+solana-test-validator
+
+solana-keygen new
+solana adress
+
+solana airdrop 2
+solana balance
+
+solana-keygen new --outfile ~/.config/solana/testwallet.json
+solana-keygen pubkey ~/.config/solana/testwallet.json
+solana transfer 9GCqyiCn3Ch9STtTF8UqqijTzAF4ynTfL2QUSr2f5ybi 0.5 --allow-unfunded-recipient
+solana balance
+solana balance ~/.config/solana/testwallet.json

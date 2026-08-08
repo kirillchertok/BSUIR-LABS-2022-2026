@@ -1,0 +1,15 @@
+Number: 100
+HP: 0.0701
+HPoff: 0.07000
+Number: 1000
+HP: 0.1893
+HPoff: 0.18862
+Number: 10000
+HP: 0.42858
+HPoff: 0.42833
+Number: 100000
+HP: 1.11437
+HPoff: 1.11514
+Number: 1000000
+HP: 2.89155
+HPoff: 2.88357

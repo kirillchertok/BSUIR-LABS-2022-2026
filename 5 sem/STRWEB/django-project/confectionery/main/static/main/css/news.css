@@ -1,0 +1,11 @@
+#news-summary{
+    width: 400px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+@media (max-width: 400px) {
+    #news-summary{
+        width: 200px;
+    }
+}

@@ -1,0 +1,108 @@
+{% extends 'main/default-layout.html' %}
+
+{% block title %}
+    Продукция
+{% endblock %}
+
+{% block content %}
+    <div class="mainProductsField">
+        <div class="accountHeader">
+            <h2>Продукция</h2>
+            {% if role == 'admin' %}
+                <form method="post" style="width: 10%; height: 100%;">
+                    {% csrf_token %}
+                    <button 
+                    type="submit"
+                    name="action"
+                    value="create"
+                    class="login-button"
+                    id="addProductField">
+                    Добавить Продукт
+                    </button>
+                </form>
+            {% endif %}
+        </div>
+        {% if form is None %}
+            <section class="control">
+                <div>
+                    <label>
+                        <input type="checkbox" id="toggle-controls">
+                        Показать настройки стиля
+                    </label>
+                </div>
+            
+                <div class="controls" id="controls">
+                    <label>
+                        Размер шрифта:
+                        <input type="range" id="font-size-slider" min="12" max="32" value="16">
+                    </label>
+                    <br>
+                    <label>
+                        Цвет текста:
+                        <input type="color" id="text-color-picker" value="#000000">
+                    </label>
+                    <br>
+                    <label>
+                        Цвет фона:
+                        <input type="color" id="background-color-picker" value="#ffffff">
+                    </label>
+                </div>
+            </section>
+            <section class="products" data-count="{{ products.count }}">
+                {% for product in products %}
+                    <div class="product-wrapper" id="{{ product.id }}" itemscope itemtype="http://schema.org/Product">
+                        <div class="product">
+                        <a href="{{ product.get_absolute_url }}"><span itemprop="name-of-product">Изделие: <strong>{{ product.name }}</strong></span></a>
+                        <br><span>Тип: <strong>{{ product.type.type }}</strong></span>
+                        <br><span itemprop="description">Описание: <strong>{{ product.description }}</strong></span>
+                        <br><span itemprop="price">Цена: <strong>{{ product.price }} BYN {% if product.type.type == 'Торт' %} <span>(1шт.)</span> {% else %} <span>(1кг.)</span> {% endif %}</strong></span>
+                        {% if product.amount == 0 %}
+                        <br><span><strong>Нет на складе</strong></span>
+                        {% endif %}
+                        <form method="post" class="product-add-delete-form">
+                            {% csrf_token %}
+                            <div class="add-delete-product-from-order">
+                                <button type="submit" name="action" value="delete-product {{ product.id }} {{ product.name }}">
+                                    <i class="fa-solid fa-minus"></i>
+                                </button>
+                                <button type="submit" name="action" value="add-product {{ product.id }} {{ product.name }}">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                        </form>
+                        </div>
+                    </div>
+                {% endfor %}
+                </section>
+                <div class="changeProductPage">
+                    <div id="priviousProductPage" class="productPageBtn" onclick="previousPage()">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </div>
+                    <div id="productPages">
+                    </div>
+                    <div id="nextProductPage" class="productPageBtn" onclick="nextPage()">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </div>
+        {% else %}
+            <div class="addField">
+                <form method="post">
+                    {% csrf_token %}
+                        <div class="change-form">
+                            {% for field in form %}
+                                {{ field }}
+                            {% endfor %}
+                            <button
+                                class="login-button"
+                                id="addNewProduct"
+                                type="submit"
+                                >Подтвердить</button>
+                            {% for error in form.error %}
+                                <p class="errors">{{ error }}</p>    
+                            {% endfor %}     
+                        </div>
+                </form>
+            </div>
+        {% endif %}
+    </div>
+{% endblock %}

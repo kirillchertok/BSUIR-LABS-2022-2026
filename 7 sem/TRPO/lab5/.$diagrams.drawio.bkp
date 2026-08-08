@@ -1,0 +1,255 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3" pages="2">
+  <diagram name="auth" id="Thk3BTftlGYrQ6JhyqYy">
+    <mxGraphModel dx="1603" dy="975" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="authPool" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span&gt;Авторизация&lt;/span&gt;&lt;span&gt;&amp;nbsp;&lt;/span&gt;&lt;span&gt;пользователя&lt;/span&gt;&lt;/font&gt;" style="swimlane;html=1;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;horizontal=0;startSize=20;horizontalStack=0;whiteSpace=wrap;fontColor=#FFFFFF;fillColor=#FFFFFF;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="220" y="160" width="1415" height="800" as="geometry" />
+        </mxCell>
+        <mxCell id="laneFrontend" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;Frontend&lt;/font&gt;" style="swimlane;html=1;startSize=20;horizontal=0;fontColor=#FFFFFF;strokeColor=#000000;fillColor=#FFFFFF;" parent="authPool" vertex="1">
+          <mxGeometry x="20" width="1395" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="feStart" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;direction=south;fillColor=#FFFFFF;strokeColor=#000000;" parent="laneFrontend" vertex="1">
+          <mxGeometry x="60" y="70" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="feEnter" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;Ввод email и пароля&lt;/font&gt;" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;fontColor=#FFFFFF;fillColor=#FFFFFF;strokeColor=#000000;" parent="laneFrontend" vertex="1">
+          <mxGeometry x="140" y="62" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="feSubmit" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;Отправка запроса на вход&lt;/font&gt;" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;fontColor=#FFFFFF;fillColor=#FFFFFF;strokeColor=#000000;" parent="laneFrontend" vertex="1">
+          <mxGeometry x="130" y="160" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="feShowOk" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;Переход в приложение&lt;/font&gt;" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;fontColor=#FFFFFF;fillColor=#FFFFFF;strokeColor=#000000;" parent="laneFrontend" vertex="1">
+          <mxGeometry x="1120" y="52" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="feShowErr" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;Показать ошибку&lt;/font&gt;" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;fontColor=#FFFFFF;fillColor=#FFFFFF;strokeColor=#000000;" parent="laneFrontend" vertex="1">
+          <mxGeometry x="1120" y="125" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="endSuccess" value="" style="points=[[0.25,0.25,0],[0.5,0,0],[0.75,0.25,0],[1,0.5,0],[0.75,0.75,0],[0.5,1,0],[0.25,0.75,0],[0,0.5,0]];shape=mxgraph.bpmn.event;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;align=center;perimeter=ellipsePerimeter;outlineConnect=0;aspect=fixed;outline=end;symbol=terminate2;fontColor=#FFFFFF;strokeColor=#000000;fillColor=#FFFFFF;" parent="laneFrontend" vertex="1">
+          <mxGeometry x="1340" y="62" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="endFail" value="" style="points=[[0.25,0.25,0],[0.5,0,0],[0.75,0.25,0],[1,0.5,0],[0.75,0.75,0],[0.5,1,0],[0.25,0.75,0],[0,0.5,0]];shape=mxgraph.bpmn.event;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;align=center;perimeter=ellipsePerimeter;outlineConnect=0;aspect=fixed;outline=end;symbol=terminate2;fontColor=#FFFFFF;strokeColor=#000000;fillColor=#FFFFFF;" parent="laneFrontend" vertex="1">
+          <mxGeometry x="1340" y="135" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;" parent="laneFrontend" source="feStart" target="feEnter" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eOkEnd" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;" parent="laneFrontend" source="feShowOk" target="endSuccess" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eErrEnd" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;" parent="laneFrontend" source="feShowErr" target="endFail" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-100" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="laneFrontend" source="feEnter" target="feSubmit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="laneBackend" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;Backend API&lt;/font&gt;" style="swimlane;html=1;startSize=20;horizontal=0;fontColor=#FFFFFF;fillColor=#FFFFFF;strokeColor=#000000;" parent="authPool" vertex="1">
+          <mxGeometry x="20" y="240" width="1395" height="380" as="geometry" />
+        </mxCell>
+        <mxCell id="beReceive" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;Получить запрос на вход&lt;/font&gt;" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;fontColor=#FFFFFF;fillColor=#FFFFFF;strokeColor=#000000;" parent="laneBackend" vertex="1">
+          <mxGeometry x="270" y="80" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="beValidate" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;Валидация email и пароля&lt;/font&gt;" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;fontColor=#FFFFFF;fillColor=#FFFFFF;strokeColor=#000000;" parent="laneBackend" vertex="1">
+          <mxGeometry x="480" y="80" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gwUserFound" value="" style="points=[[0.25,0.25,0],[0.5,0,0],[0.75,0.25,0],[1,0.5,0],[0.75,0.75,0],[0.5,1,0],[0.25,0.75,0],[0,0.5,0]];shape=mxgraph.bpmn.gateway2;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;align=center;perimeter=rhombusPerimeter;outlineConnect=0;outline=none;symbol=none;gwType=exclusive;fillColor=#FFFFFF;strokeColor=#000000;" parent="laneBackend" vertex="1">
+          <mxGeometry x="740" y="310" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="lblNoUser" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Пользователя нет&lt;/span&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="laneBackend" vertex="1">
+          <mxGeometry x="650" y="270" width="120" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="lblYesUser" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Да&lt;/span&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="laneBackend" vertex="1">
+          <mxGeometry x="800" y="320" width="22" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="gwActive" value="" style="points=[[0.25,0.25,0],[0.5,0,0],[0.75,0.25,0],[1,0.5,0],[0.75,0.75,0],[0.5,1,0],[0.25,0.75,0],[0,0.5,0]];shape=mxgraph.bpmn.gateway2;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;align=center;perimeter=rhombusPerimeter;outlineConnect=0;outline=none;symbol=none;gwType=exclusive;fillColor=#FFFFFF;strokeColor=#000000;" parent="laneBackend" vertex="1">
+          <mxGeometry x="1260" y="232" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="gwPassOk" value="" style="points=[[0.25,0.25,0],[0.5,0,0],[0.75,0.25,0],[1,0.5,0],[0.75,0.75,0],[0.5,1,0],[0.25,0.75,0],[0,0.5,0]];shape=mxgraph.bpmn.gateway2;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;align=center;perimeter=rhombusPerimeter;outlineConnect=0;outline=none;symbol=none;gwType=exclusive;fillColor=#FFFFFF;strokeColor=#000000;" parent="laneBackend" vertex="1">
+          <mxGeometry x="1070" y="310" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;" parent="laneBackend" source="beReceive" target="beValidate" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-78" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="laneBackend" source="beCheckActive">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1070" y="335" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="beCheckActive" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;Проверка is_active&lt;/font&gt;" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;fontColor=#FFFFFF;fillColor=#FFFFFF;strokeColor=#000000;" parent="laneBackend" vertex="1">
+          <mxGeometry x="851" y="305" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="eUserToActive" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;" parent="laneBackend" source="gwUserFound" target="beCheckActive" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-59" value="" style="points=[[0.145,0.145,0],[0.5,0,0],[0.855,0.145,0],[1,0.5,0],[0.855,0.855,0],[0.5,1,0],[0.145,0.855,0],[0,0.5,0]];shape=mxgraph.bpmn.event;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;align=center;perimeter=ellipsePerimeter;outlineConnect=0;aspect=fixed;outline=boundInt;symbol=error;" vertex="1" parent="laneBackend">
+          <mxGeometry x="740" y="200" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="laneBackend" source="gwUserFound" target="MLSZO1BxTvpAzoIp-dtu-59">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-83" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Да&lt;/span&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="laneBackend">
+          <mxGeometry x="1120" y="320" width="22" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-84" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="laneBackend" source="gwPassOk" target="MLSZO1BxTvpAzoIp-dtu-59">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-85" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Нет&lt;/span&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="laneBackend">
+          <mxGeometry x="1060" y="290" width="40" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-86" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="laneBackend" source="gwActive" target="MLSZO1BxTvpAzoIp-dtu-59">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-87" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Нет&lt;/span&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="laneBackend">
+          <mxGeometry x="1220" y="240" width="40" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="beSendOk" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;Ответ: вход выполнен&lt;/font&gt;" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;fontColor=#FFFFFF;fillColor=#FFFFFF;strokeColor=#000000;" parent="laneBackend" vertex="1">
+          <mxGeometry x="1205" y="100" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-88" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="laneBackend" source="gwActive" target="beSendOk">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-89" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Да&lt;/span&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="laneBackend">
+          <mxGeometry x="1288" y="220" width="22" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="beAudit" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;Записать аудит (LOGIN_SUCCESS / LOGIN_FAILED)&lt;/font&gt;" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;fontColor=#FFFFFF;fillColor=#FFFFFF;strokeColor=#000000;" parent="laneBackend" vertex="1">
+          <mxGeometry x="892" y="99" width="250" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-90" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="laneBackend" source="beSendOk" target="beAudit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-91" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="laneBackend" source="MLSZO1BxTvpAzoIp-dtu-59" target="beAudit">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="765" y="130" />
+              <mxPoint x="841" y="130" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-99" value="" style="shape=mxgraph.bpmn.data2;labelPosition=center;verticalLabelPosition=bottom;align=center;verticalAlign=top;size=42;html=1;bpmnTransferType=input;" vertex="1" parent="laneBackend">
+          <mxGeometry x="144" y="50" width="80" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-102" value="Данные пользователя" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="laneBackend">
+          <mxGeometry x="124" y="150" width="120" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-108" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;strokeColor=#000000;endArrow=none;endFill=0;exitX=0;exitY=0.681;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0;entryDx=80;entryDy=71;entryPerimeter=0;startArrow=block;startFill=0;" edge="1" parent="laneBackend" source="beReceive" target="MLSZO1BxTvpAzoIp-dtu-99">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="90" as="sourcePoint" />
+            <mxPoint x="352" y="20" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="laneDB" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;Database&lt;/font&gt;" style="swimlane;html=1;startSize=20;horizontal=0;fontColor=#FFFFFF;strokeColor=#000000;fillColor=#FFFFFF;" parent="authPool" vertex="1">
+          <mxGeometry x="20" y="620" width="1395" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="dbFindUser" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;Запрос в базу данных&lt;/font&gt;" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;fontColor=#FFFFFF;fillColor=#FFFFFF;strokeColor=#000000;" parent="laneDB" vertex="1">
+          <mxGeometry x="537.5" y="40" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dbStore" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;MongoDB&lt;/font&gt;" style="shape=datastore;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;" parent="laneDB" vertex="1">
+          <mxGeometry x="810" y="90" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="edgeDbStoreToFind" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#000000;startArrow=block;startFill=0;dashed=1;endArrow=none;endFill=0;" parent="laneDB" source="dbStore" target="dbFindUser" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="beVerifyPass" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;Сравнение password_hash&lt;/font&gt;" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;fontColor=#FFFFFF;fillColor=#FFFFFF;strokeColor=#000000;" parent="laneDB" vertex="1">
+          <mxGeometry x="1160" y="40" width="175" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-103" value="" style="shape=mxgraph.bpmn.data2;labelPosition=center;verticalLabelPosition=bottom;align=center;verticalAlign=top;size=42;html=1;bpmnTransferType=input;" vertex="1" parent="laneDB">
+          <mxGeometry x="1040" y="50" width="80" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-105" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;strokeColor=#000000;endArrow=none;endFill=0;exitX=0.992;exitY=0.587;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.003;entryY=0.753;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=block;startFill=0;" edge="1" parent="laneDB" source="dbStore" target="MLSZO1BxTvpAzoIp-dtu-103">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1375" y="290" as="sourcePoint" />
+            <mxPoint x="1020" y="575" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-106" value="Данные события" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="laneDB">
+          <mxGeometry x="1130" y="110" width="120" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="m3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;strokeColor=#000000;endArrow=block;endFill=0;" parent="authPool" source="dbFindUser" target="gwUserFound" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-80" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;strokeColor=#000000;endArrow=block;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="authPool" source="gwPassOk" target="beVerifyPass">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1250" y="520" as="sourcePoint" />
+            <mxPoint x="1286" y="841" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-82" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;strokeColor=#000000;endArrow=none;endFill=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=block;startFill=0;" edge="1" parent="authPool" source="feShowErr" target="MLSZO1BxTvpAzoIp-dtu-59">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1641" y="860" as="sourcePoint" />
+            <mxPoint x="1640" y="720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-81" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;strokeColor=#000000;endArrow=block;endFill=0;exitX=0.75;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="authPool" source="beVerifyPass" target="gwActive">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1370" y="620" as="sourcePoint" />
+            <mxPoint x="1310" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-93" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;strokeColor=#000000;endArrow=none;endFill=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=block;startFill=0;" edge="1" parent="authPool" source="feShowOk" target="beSendOk">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1665" y="310" as="sourcePoint" />
+            <mxPoint x="1310" y="595" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-104" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;strokeColor=#000000;endArrow=none;endFill=0;exitX=0;exitY=0;exitDx=19;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=block;startFill=0;" edge="1" parent="authPool" source="MLSZO1BxTvpAzoIp-dtu-103" target="beAudit">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1355" y="960" as="sourcePoint" />
+            <mxPoint x="1000" y="1245" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-107" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;strokeColor=#000000;endArrow=none;endFill=0;exitX=0;exitY=0;exitDx=19;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=block;startFill=0;" edge="1" parent="authPool" source="MLSZO1BxTvpAzoIp-dtu-99" target="feSubmit">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="955" y="400" as="sourcePoint" />
+            <mxPoint x="600" y="685" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-109" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;endArrow=block;endFill=0;" edge="1" parent="authPool" source="beValidate" target="dbFindUser">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="actorLane" value="" style="swimlane;html=1;startSize=0;horizontal=0;fontColor=#FFFFFF;strokeColor=#000000;fillColor=#FFFFFF;" parent="1" vertex="1">
+          <mxGeometry x="260" y="60" width="1280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="actorText" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;Пользователь&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="actorLane" vertex="1">
+          <mxGeometry x="560" y="15" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="actorToStart" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=block;endFill=0;strokeColor=#000000;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="actorLane" target="feStart" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="420" y="210" />
+              <mxPoint x="312" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-96" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=block;endFill=0;strokeColor=#000000;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.918;entryY=1.009;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="feShowOk" target="actorLane">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1435" y="170" />
+              <mxPoint x="1435" y="170" />
+            </Array>
+            <mxPoint x="1570" y="190" as="sourcePoint" />
+            <mxPoint x="1450" y="282" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MLSZO1BxTvpAzoIp-dtu-97" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=block;endFill=0;strokeColor=#000000;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.985;entryY=1.006;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="feShowErr" target="actorLane">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1435" y="280" />
+              <mxPoint x="1520" y="280" />
+              <mxPoint x="1520" y="120" />
+            </Array>
+            <mxPoint x="1500" y="371" as="sourcePoint" />
+            <mxPoint x="1500" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="RLJ4i9rcnEwSai4XNosU" name="creating playlist">
+    <mxGraphModel dx="1042" dy="634" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
